@@ -4,8 +4,10 @@
 - ["Was she murdered?"](#was-she-murdered)
 - ["Daughter, Mrs. Francis Downey"](#daughter-mrs-francis-downey)
 - [Turned back twice](#turned-back-twice)
+- [Never to be sold](#never-to-be-sold)
 - [Which one is John Ambrose?](#which-one-is-john-ambrose)
 - [The man nobody could place](#the-man-nobody-could-place)
+- [The brother on Granite Street](#the-brother-on-granite-street)
 - [A Walsh in every house](#a-walsh-in-every-house)
 - [The women of Fleur de Lys write to the Prime Minister](#the-women-of-fleur-de-lys-write-to-the-prime-minister)
 - [Seven miles of ski runs](#seven-miles-of-ski-runs)
@@ -67,9 +69,11 @@ They put her down as a widow who could read and write, 5 foot 2 and fair, with g
 
 That's Cecilia. It's the only record found so far that says outright whose daughter she was. She had five months left. She died of tuberculosis on 18 April 1912.
 
+Ann died in East Boston on 26 November 1918. A clerk asked one of her sons who her parents were, and he knew: John Philpott and Elizabeth Maloney, both born in Bonavista Bay. That took the tree back another generation.
+
 There was a family Bible too, with the children's births written in it. In July 1946 the priest at Grand Falls copied her brother Patrick's birth out of it. If you know who has that Bible now, tell John.
 
-Where it comes from: [the first page](https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K) and [the second](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V); [Patrick's birth paper, 1946](https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593) (Ancestry, needs an account); [Cecilia's headstone](https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20Cecilia%20%281912%29%20COC01-1786.htm).
+Where it comes from: [the first page](https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K) and [the second](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V); [Boston's register of deaths, 1918](https://www.familysearch.org/ark:/61903/3:1:33S7-9R62-6NN); [Patrick's birth paper, 1946](https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593) (Ancestry, needs an account); [Cecilia's headstone](https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20Cecilia%20%281912%29%20COC01-1786.htm).
 
 ![Handwritten form. Under nearest relative it says Daughter, Mrs. Francis Downey](../site/pics/ann1911c.jpg)
 
@@ -107,6 +111,24 @@ Francis Downey and Cecilia McCormack. Family photographs, courtesy of the Downey
 
 The American list at Yarmouth, 14 September 1915, with the stamp beside every one of them. United States National Archives
 
+## Never to be sold
+
+*1911 to 1916*
+
+James Philpott was a fisherman at Indian Arm in Bonavista Bay. He was probably some relation of Cecilia Downey's mother, who was a Philpott from there. On 13 December 1911 he had his will typed up. It was read over to him, and he put his X on it.
+
+The land and the houses were for his wife Elizabeth as long as she lived. After her they'd go to his brother Nicholas's three sons. And they were "never to be sold to anybody who shall not be named Philpott".
+
+One of the men who witnessed that X was a lawyer named W. R. Warren. Twelve years later he was Prime Minister of Newfoundland. The other was his law student, Cyril James Fox. In 1946 Fox was the first chairman of the National Convention, which met to work out what Newfoundland was going to be.
+
+In April 1914 James sent a letter in to the Supreme Court, to be clear about what was hers: "five houses big and small", his wharf, two cows with their calves, and three sheep. He died that November.
+
+He'd put Nicholas in charge of it all. Nearly two years later Elizabeth went to court and swore she believed Nicholas had lost the will, and the letter along with it. Lucky for her there were copies. Two days after Christmas 1916 a judge put his initials on them and gave her the job instead.
+
+Does a Philpott still have the land? If you know, tell John.
+
+Where it comes from: [the will](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBK-W), [the letter](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RS18-5), [Elizabeth's petition](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBP-J) and [the judge's order](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBL-Z), FamilySearch (free account); [W. R. Warren, The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/william-robertson-warren); [Cyril J. Fox, Wikipedia](https://en.wikipedia.org/wiki/Cyril_J._Fox).
+
 ## Which one is John Ambrose?
 
 *October 1951*
@@ -138,6 +160,24 @@ Where it comes from: [Carbonear Catholic baptisms](https://ngb.chebucto.org/Vsta
 ![Printed table of names, dates and acres](../site/pics/rg1831.jpg)
 
 The *Royal Gazette*, 10 May 1831. Robert Antle is the tenth name: two acres at Carbonear. [Memorial University Digital Archives](https://collections.mun.ca/digital/collection/royalgazette/id/2177)
+
+## The brother on Granite Street
+
+*1878*
+
+Michael Downey was born in 1799, and that's where the Downeys on Jack's side used to stop. No record says who his parents were. The best guess was Thomas Downey and Margaret Kelly, who got married at Bonavista in January 1789, because there wasn't another Downey couple anywhere near there.
+
+Boston's clerks were nosy, though. When somebody died they wrote down the father and the mother and where the two of them were born. So if one of Michael's brothers or sisters ever moved to Boston, their death could say what his doesn't.
+
+On 3 December 1878 a labourer named Thomas Downey died at 9 Granite Street. He was 78 and he was born in Newfoundland. His parents are down as Thomas and Margaret, both born in Ireland.
+
+Was he Michael's brother? His widow Johanna died eleven months later at 7 Granite Street, and her maiden name was Kelly. Back in Bonavista Bay there'd been a Thomas Downey at Tickle Cove with a wife who was a Kelly. They got married in St. John's in November 1833. When Michael's son Daniel was christened in January 1835, Thomas Downey was his godfather.
+
+So it's likely, and it's the closest anybody has come. It would make Michael's mother and father Irish, and here by 1789. What part of Ireland, nobody knows yet.
+
+One thing doesn't fit. When the family's papers in Boston name a place in Newfoundland, it's St. John's, and never Bonavista Bay. But his children aren't in the index to St. John's Catholic registers. It could be that to a clerk in Boston, St. John's and Newfoundland were the same thing.
+
+Where it comes from: Boston's registers of deaths, [1878](https://www.familysearch.org/ark:/61903/3:1:S3HY-6WJ4-S8) and [1879](https://www.familysearch.org/ark:/61903/3:1:3QS7-8975-9VZ1), FamilySearch (free account); [the wedding in 1833](https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240861_00208?pId=18740) (Ancestry, needs an account); [King's Cove christenings](https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml); [John Mannion's card for the 1789 wedding](https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052729.jpg).
 
 ## A Walsh in every house
 

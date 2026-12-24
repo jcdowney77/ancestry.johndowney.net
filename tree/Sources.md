@@ -283,8 +283,26 @@ Some of the old clippings are on the [Pictures](https://ancestry.johndowney.net/
 - [John Thomas's citizenship papers, 1917](https://www.familysearch.org/ark:/61903/1:1:654V-S2TT): John Thomas McCormack, born at Southern Bay on 28 October 1874, wife Annie, 8 November 1917. Massachusetts, Naturalization Records
 - [Patrick McCormack's death, 1921](https://www.familysearch.org/ark:/61903/1:1:6PFK-2NPV): Patrick McCormack, died in Boston on 5 March 1921, aged 64, born in "Barrister Bay" to James McCormack and Rebecca "Tanner". Massachusetts, State Vital Records
 
+### The Philpotts and Mullowneys in Boston
+
+- [Ann's death, 1918](https://www.familysearch.org/ark:/61903/1:1:KBZ1-VJR): Ann Philpott McCormack, died in Boston on 26 November 1918, 70, widow of John F McCormack. Parents John Philpott and Elizabeth Maloney. Massachusetts, State Vital Records
+- [Winifred Walker's death, 1922](https://www.familysearch.org/ark:/61903/1:1:6PX7-MYPP): Winifred Maloney Walker, died in Boston on 26 April 1922, 78, born at "Bona Vista, Newfoundland", widow of William Walker. Parents Andrew Maloney and Annie Prince. Massachusetts, State Vital Records
+
+### The other Downeys in Boston
+
+- [Thomas Downey's death, 1878](https://www.familysearch.org/ark:/61903/1:1:N7K8-WDM): Thomas Downey, died in Boston on 3 December 1878, 78, born in Newfoundland. Parents Thomas and Margaret. Massachusetts, State Vital Records
+- [Johanna Downey's death, 1879](https://www.familysearch.org/ark:/61903/1:1:FH5W-7BF): Joanna Kelly Downey, died in Boston on 4 November 1879, 67, widow of Thomas. Parents Patrick and Catharine Kelly. Massachusetts, Town Clerk, Vital and Town Records
+- [Joseph](https://www.familysearch.org/ark:/61903/1:1:KBZB-1JJ): Joseph Downey, their son, died in Boston on 13 March 1917, about 80. Massachusetts, State Vital Records
+- [Catharine](https://www.familysearch.org/ark:/61903/1:1:N75C-RLG): Catharine Westwater, their daughter, died in Boston on 18 December 1886, 48, born at "St. Johns, N. F." Massachusetts, State Vital Records
+- [Patrick](https://www.familysearch.org/ark:/61903/1:1:6ZX4-BWLH): Patrick F Downey, their son, died at Quincy, Massachusetts, on 20 March 1921, 80, born in Newfoundland. Massachusetts, State Vital Records
+- [Mary](https://www.familysearch.org/ark:/61903/1:1:FH8G-ZHK): Mary Allen, their daughter, died at Quincy on 4 August 1892. Massachusetts, Deaths and Burials
+- [Thomas](https://www.familysearch.org/ark:/61903/1:1:NW7C-MZ8): Thomas J. Downey, their son, died at Chelsea, Massachusetts, in May 1895, 40, born in Newfoundland, with both parents down as born in Ireland. Massachusetts, State Vital Records
+- [Margaret](https://www.familysearch.org/ark:/61903/1:1:FH4C-N7V): Margaret Sheehan, their daughter, died in Boston on 14 January 1905, 45. Massachusetts, Town Clerk, Vital and Town Records
+- [Francis Downey's death, 1919](https://www.familysearch.org/ark:/61903/1:1:23TF-8W9): Francis Downey, Michael and Bridget's son, died at Somerville, Massachusetts, on 4 October 1919. Massachusetts, State Vital Records
+
 ### Mark Walker and Mary Downey
 
+- [William Walker's wedding, 1903](https://www.familysearch.org/ark:/61903/1:1:FHFH-7CW): William Walker, 28, and Bridget E Ganly, Boston, 27 May 1903. His parents are Mark Walker and Mary Downey. Massachusetts, State Vital Records
 - [Michael Walker's wedding, 1904](https://www.familysearch.org/ark:/61903/1:1:N4H4-23K): Michael Walker, Boston, 6 January 1904. Massachusetts, State Vital Records
 - [Samuel Walker's wedding, 1909](https://www.familysearch.org/ark:/61903/1:1:N4FC-VH3): Samuel Walker, Salem, 8 November 1909. Massachusetts, State Vital Records
 - [1910 census](https://www.familysearch.org/ark:/61903/1:1:M2KX-YDN): Mark and Mary Walker in Boston, Ward 1. United States Census, 1910
@@ -296,6 +314,23 @@ Some of the old clippings are on the [Pictures](https://ancestry.johndowney.net/
 ### Pages of handwriting on FamilySearch
 
 These are pictures of the pages themselves, found with FamilySearch's [full-text search](https://www.familysearch.org/en/search/full-text). A computer has read the handwriting, so it can be searched for any word. They need the free account. The ones marked "read by eye" were checked against the picture. The others go by the computer's reading, so look before quoting one.
+
+#### Boston's own registers
+
+- [Register of deaths, 1918](https://www.familysearch.org/ark:/61903/3:1:33S7-9R62-6NN): no. 15622. Ann McCormack, 70, widow of John F McCormack, 790 Saratoga Street. Maiden name Philpott, born in Bonavista Bay. Father John Philpott, mother Elizabeth Maloney, both born in Bonavista Bay. Buried at Holy Cross, Malden. Her son gave the facts. Read by eye
+- [Register of deaths, 1922](https://www.familysearch.org/ark:/61903/3:1:3QHJ-5Q7L-59D8): no. 4240. Winifred Walker, 78, widow of William Walker, 5 Havre Street. Maiden name Maloney, born at "Bona Vista N F". Father Andrew Maloney, mother Annie Prince, both born at Bonavista. Read by eye
+- [Register of deaths, 1878](https://www.familysearch.org/ark:/61903/3:1:S3HY-6WJ4-S8): no. 7021. Thomas Downey, 78, married, labourer, 9 Granite Street, born "St. Johns N.F." Parents Thomas and Margaret, both born in Ireland. Read by eye
+- [Register of deaths, 1879](https://www.familysearch.org/ark:/61903/3:1:3QS7-8975-9VZ1): no. 6188. Joanna Downey, maiden name Kelly, 67, widow of Thomas, 7 Granite Street, born in Ireland. Parents Patrick and Catharine, both born in Ireland. Read by eye
+- [Joseph Downey's citizenship papers, 1880](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMJ-G32H-Y): born at "St Johns New Foundland" about 8 December 1840, landed at Boston about 19 September 1857. Read by eye
+- [Francis Downey's death certificate, 1919](https://www.familysearch.org/ark:/61903/3:1:33S7-8BT3-7GR): 9 Dana Street, Somerville, carpenter, born in April 1860. Father Michael Downey and mother Bridget Long, both born in Newfoundland. Read by eye
+- [James McCormack's death certificate, 1914](https://www.familysearch.org/ark:/61903/3:1:3QS7-89J2-Q3XD): carpenter, 36, widower, 527 Bennington Street, East Boston, tuberculosis. Parents John McCormack and Annie Philpott, both born in Bonavista Bay. His brother gave the facts. Read by eye
+
+#### James Philpott of Indian Arm
+
+- [His will, 13 December 1911](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBK-W): signed with an X, with W. R. Warren and Cyril James Fox as witnesses. Read by eye
+- [His letter, 21 April 1914](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RS18-5): what he wanted his wife to have. The witnesses are M. E. and J. D. Mullowney of Indian Arm. Read by eye
+- [His widow's petition, September 1916](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBP-J): she believes his brother Nicholas has lost the will and the letter. This is the second page. The first is the picture before it. Read by eye
+- [The judge's order, 27 December 1916](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR7-RSBL-Z): copies of both papers accepted, and the widow put in charge. Read by eye
 
 #### The McCormacks
 
@@ -335,6 +370,15 @@ The lists are U.S. National Archives microfilm, series M1464. The pictures are o
 - [1935 census of Newfoundland](https://www.ancestry.ca/search/collections/61493/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
 - [1945 census of Newfoundland](https://www.ancestry.ca/search/collections/61492/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
 - [1931 census of Canada](https://www.ancestry.ca/search/collections/62640/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
+
+### St. John's Catholic registers, 1793 to 1899
+
+Ancestry has these as [Newfoundland, Church Records, 1793-1899](https://www.ancestry.ca/search/collections/61509/), with pictures of the pages. The index gives a name, a date and sometimes the husband or wife. Everything else has to be read off the picture. People from the bays got married in town in the fall, so it's worth looking even if your family never lived there.
+
+- [The wedding of Thomas Downey and Judy Kelly, 18 November 1833](https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240861_00208?pId=18740): "Thomas Dawney to Judy Kelly", with Phillip Murphy as a witness. Read by eye
+- [The wedding of Daniel Downey and Mary Cahill, 22 November 1836](https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240861_00243?pId=19222): "Daniel Downey of Bona Vista". Micheal and Alice Cahill were the witnesses. Read by eye
+- [Daniel and Mary's son Thomas, christened in March 1844](https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240863_00059?pId=56559): Read by eye
+- [Joseph Downey and Catherine Legg's wedding certificate, 13 November 1825](https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240862_00178?pId=1115): married at Bonavista by Father James Sinnott. A printed form with both their marks on it. Read by eye
 
 ## Library and Archives Canada
 

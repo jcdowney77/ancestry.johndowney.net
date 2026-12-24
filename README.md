@@ -9,6 +9,8 @@ The Downeys, Antles and Walshes of Coachman's Cove and Fleur de Lys, Newfoundlan
 - [Dobbin the Diver](tree/Dobbin%20the%20Diver.md). A fisherman from St. Mary's who went down to more than fifty wrecks in a suit that leaked.
 - ["Was she murdered?"](tree/Stories.md#was-she-murdered) A body on Belle Isle in 1902, and a silver brooch that went to Coachman's Cove.
 - [Turned back twice](tree/Stories.md#turned-back-twice). A widower and five of his children try to get to Boston in 1915.
+- [The brother on Granite Street](tree/Stories.md#the-brother-on-granite-street). A nosy clerk in Boston in 1878 writes down who somebody's parents were.
+- [Never to be sold](tree/Stories.md#never-to-be-sold). A fisherman's will, a lawyer who'd be Prime Minister, and a brother who may have lost it.
 - [The rest of them](tree/Stories.md)
 
 ## What's in here

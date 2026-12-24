@@ -9,7 +9,7 @@
    "Born 5 August 1799 and died 11 April 1871, according to his headstone. The note in the cemetery list says it \"stands alone in a cove\".",
    "Married Bridget Long of Tickle Cove on 2 January 1834.",
    "He was one of the guardians, the local men the French crews paid to mind their boats and gear over the winter.",
-   "He was born in Newfoundland. John Mannion's card says Ireland. But the 1869 census has two Irish-born people in the cove, and they were Andrew Dunn and Patrick Shelley."
+   "He was born in Newfoundland. John Mannion's card says Ireland. But the 1869 census has two Irish-born people in the cove, and they were Andrew Dunn and Patrick Shelley. When Michael's son Francis died near Boston in 1919, his certificate had both parents born in Newfoundland."
   ],
   "sources": [
    {
@@ -43,6 +43,10 @@
    {
     "label": "Directory 1871",
     "link": "https://ngb.chebucto.org/Directories/L1871/71-coachm.shtml"
+   },
+   {
+    "label": "Francis Downey's death certificate, 1919 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:33S7-8BT3-7GR"
    }
   ]
  },
@@ -491,14 +495,15 @@
  {
   "id": "anne",
   "name": "Anne Philpott",
-  "dates": "born about 1847",
+  "dates": "c1847 to 1918",
   "parent_label": "Proved",
   "why": "In November 1911 the Americans asked for her nearest relative back home, and she said \"Daughter - Mrs. Francis Downey\".",
   "facts": [
    "She was 64 then, and a widow, going to her son James in East Boston with Andrew, Elias and two of her grandsons.",
    "The clerk wrote down what she looked like: 5 foot 2 and fair, with grey hair and blue eyes. She could read and write, and she was born in Bonavista Bay.",
    "In January 1885 they were in St. John's, where St. Patrick's christened their daughter Monica. Their son Patrick's obituary says the family lived there when he was small.",
-   "The online trees have her born on 6 May 1848. They don't agree on when she died."
+   "She died at 790 Saratoga Street, East Boston, on 26 November 1918, and she's buried at Holy Cross Cemetery in Malden.",
+   "The online trees have her born on 6 May 1848. Some of them have her dying in 1944, which is wrong."
   ],
   "sources": [
    {
@@ -508,6 +513,10 @@
    {
     "label": "The second half of the page (FamilySearch, free account)",
     "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V"
+   },
+   {
+    "label": "Register of deaths, 1918 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:33S7-9R62-6NN"
    },
    {
     "label": "Patrick's christening, 1877",
@@ -861,16 +870,20 @@
   "id": "jphil",
   "name": "John Philpott",
   "dates": "married 1846",
-  "parent_label": "Likely",
-  "why": "No record says it outright. But John McCormack was at Indian Arm when the Philpotts lived there, both families ended up at Coachman's Cove, and two of the McCormack boys had the same names as two of the Philpott men, Andrew and Elias. There was at least one other Philpott house at Indian Arm, so it isn't certain.",
+  "parent_label": "Proved",
+  "why": "When Anne died in East Boston in 1918, her son told the clerk who her parents were: John Philpott and Elizabeth Maloney, both born in Bonavista Bay.",
   "facts": [
    "Married Elizabeth Mullowney on 26 October 1846.",
    "They had children christened at Indian Arm in 1864 and 1869.",
-   "When Anne's son Patrick was christened in 1878, the godparents were a Thomas and Margaret Maloney. That's Mullowney, and Elizabeth had a brother Thomas.",
    "The online trees have him dying in 1895, and a John Philpott did die at King's Cove that January. John Mannion had that one married to Joanna Heaney. But another John Philpot died at Plate Cove in October 1885, in his 81st year, and he fits her better.",
-   "The Philpotts were English and were at Bonavista by 1786. The highest hill in Keels is Philpotts Hill."
+   "The Philpotts were English and were at Bonavista by 1786. The highest hill in Keels is Philpotts Hill.",
+   "There was a second house of Philpotts at Indian Arm. One of them left his land with orders that it was never to be sold to anybody who wasn't a Philpott."
   ],
   "sources": [
+   {
+    "label": "Register of deaths, 1918 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:33S7-9R62-6NN"
+   },
    {
     "label": "Mannion's card, John and Elizabeth's wedding",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052818.jpg"
@@ -886,10 +899,6 @@
    {
     "label": "Indian Arm baptisms",
     "link": "https://ngb.chebucto.org/Parish/bon/bon-bap-019.shtml"
-   },
-   {
-    "label": "Patrick's birth paper, 1946 (Ancestry, needs an account)",
-    "link": "https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593"
    },
    {
     "label": "Indian Arm marriages",
@@ -917,12 +926,17 @@
   "id": "emull",
   "name": "Elizabeth Mullowney",
   "dates": "c1824 to 1901",
-  "parent_label": "Likely",
-  "why": "The same evidence as for John.",
+  "parent_label": "Proved",
+  "why": "The same page as for John. It has her as Elizabeth Maloney, which is one of the ways Mullowney got written down.",
   "facts": [
+   "When Anne's son Patrick was christened in 1878, the godparents were a Thomas and Margaret Maloney. Elizabeth looks to have had a brother Thomas.",
    "Buried at Coachman's Cove. Her sons Andrew and Elias put up the stone: died 8 October 1901, aged 77."
   ],
   "sources": [
+   {
+    "label": "Register of deaths, 1918 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:33S7-9R62-6NN"
+   },
    {
     "label": "Headstone photo",
     "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/PHILPOT%2C%20Elizabeth%20%281901%29%20COC01-0856.htm"
@@ -930,6 +944,10 @@
    {
     "label": "Mannion's card, John and Elizabeth's wedding",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052818.jpg"
+   },
+   {
+    "label": "Patrick's birth paper, 1946 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593"
    },
    {
     "label": "Online trees",
@@ -945,6 +963,7 @@
   "why": "The only Elizabeth Mullowney in the King's Cove register of anything like the right age is Betsy, christened to Andrew and Anne in March 1827. Elizabeth called a son Andrew. Her headstone makes her about three years older than Betsy.",
   "facts": [
    "Married Ann Prince of Tickle Cove on 10 April 1825, with Thomas Mullowney as a witness.",
+   "He and Ann had a daughter who died in Boston in 1922, Winifred Walker. The register there has the name as Maloney, the way it has Elizabeth's.",
    "Trees say he died in 1863. He buried his wife Ann in December 1868."
   ],
   "sources": [
@@ -955,6 +974,10 @@
    {
     "label": "Mannion's card, the Mullowneys",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Register of deaths, 1922 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5Q7L-59D8"
    },
    {
     "label": "Ann's headstone",
@@ -974,7 +997,8 @@
   "why": "The same christening as for Andrew.",
   "facts": [
    "She was taken into the Catholic church the day before she married.",
-   "Died 13 December 1868. Andrew put up the stone at Open Hall. It says she was 56, which would make her 13 when they married, so either the stone is wrong or she was his second Ann."
+   "Died 13 December 1868. Andrew put up the stone at Open Hall. It says she was 56, which would make her 13 when they married, so either the stone is wrong or she was his second Ann.",
+   "Their daughter Winifred died in East Boston in 1922, aged 78. The register there names her mother as Annie Prince, born at Bonavista."
   ],
   "sources": [
    {
@@ -992,6 +1016,10 @@
    {
     "label": "Mannion's card, King's Cove converts",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052447.jpg"
+   },
+   {
+    "label": "Register of deaths, 1922 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5Q7L-59D8"
    }
   ]
  },
@@ -1138,18 +1166,26 @@
   "name": "Thomas Downey",
   "dates": "at Bonavista by 1789",
   "parent_label": "Likely",
-  "why": "No record names the parents of Michael, John or Margaret. But Thomas and Margaret are the only Downey couple on record in Bonavista Bay early enough, and the same few families keep turning up around all of them.",
+  "why": "No record names the parents of Michael, John or Margaret. But Thomas and Margaret are the only Downey couple on record in Bonavista Bay early enough, and they had a son named Thomas who looks to be the Thomas Downey of Tickle Cove, godfather to Michael's son Daniel.",
   "facts": [
-   "He married Margaret Kelly at Bonavista on 14 January 1789. The register online has him as Dominey. John Mannion read the same line as Downey, and the same minister wrote Honor Downey as \"Domney\" when she married William Gale in 1809.",
+   "Born in Ireland, and so was Margaret. That comes from their son Thomas, who died in Boston in December 1878 at 78. The register there has his parents as Thomas and Margaret.",
+   "The son's widow died on the same street eleven months later, and she'd been a Kelly. In 1841 the wife of Thomas Downey of Tickle Cove looked after the estate of a Thomas Kelly there. That's how the two Thomases look to be one man.",
+   "Thomas senior married Margaret Kelly at Bonavista on 14 January 1789. The register online has him as Dominey. John Mannion read the same line as Downey, and the same minister wrote Honor Downey as \"Domney\" when she married William Gale in 1809.",
    "In August 1803 he was a witness at a Bonavista wedding, beside a Mary Kelly.",
    "William Gale was a witness when Michael married in 1834.",
-   "There were Kellys at Tickle Cove as well. In 1841 it was another Thomas Downey's wife, Johanna, who looked after the estate of a Thomas Kelly there.",
-   "Michael was born in Newfoundland in 1799, so there had to be a Downey couple here by then. John Mannion's card for the Tickle Cove Downeys calls it a Bonavista name.",
    "One thing cuts against it. John and Margaret were born about 1811, which is 22 years after the wedding.",
    "Some online trees make Michael's parents Daniel Downey and Catherine Murphy. No record of that couple has turned up.",
    "There's still a Downey's Lane in Bonavista. Which Downey it's named for isn't known."
   ],
   "sources": [
+   {
+    "label": "Register of deaths, 1878 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WJ4-S8"
+   },
+   {
+    "label": "Register of deaths, 1879 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8975-9VZ1"
+   },
    {
     "label": "Bonavista marriages 1786 to 1812",
     "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-mar-1786-1812-p-1-24-bon.shtml"
@@ -1173,6 +1209,14 @@
    {
     "label": "Johanna Downey's bond, 15 May 1841 (FamilySearch, free account)",
     "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLV-FSGY"
+   },
+   {
+    "label": "The wedding of Thomas Downey and Judy Kelly, 18 November 1833 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/61509/images/FS_005240861_00208?pId=18740"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
    },
    {
     "label": "Mannion's card, Coachman's Cove",
@@ -2102,9 +2146,14 @@
   "why": "The same evidence as for Thomas.",
   "facts": [
    "The register has her as \"Marget Killy\". Mannion's card says Elizabeth Kelley.",
-   "In August 1803 a Margaret Downey was a witness when Bridget Kelly got married at Bonavista, beside a John Kelly. That looks like Margaret standing up for her own sister."
+   "In August 1803 a Margaret Downey was a witness when Bridget Kelly got married at Bonavista, beside a John Kelly. That looks like Margaret standing up for her own sister.",
+   "Born in Ireland, according to the Boston register that names her as the mother of Thomas Downey, who died there in 1878."
   ],
   "sources": [
+   {
+    "label": "Register of deaths, 1878 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WJ4-S8"
+   },
    {
     "label": "Bonavista marriages 1786 to 1812",
     "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-mar-1786-1812-p-1-24-bon.shtml"
