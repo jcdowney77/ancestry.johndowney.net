@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ancestry.johndowney.net/sitemap.xml

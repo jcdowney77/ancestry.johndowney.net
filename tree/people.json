@@ -1,0 +1,2068 @@
+[
+ {
+  "id": "michael",
+  "name": "Michael Downey",
+  "dates": "1799 to 1871",
+  "parent_label": "Proved",
+  "why": "Daniel's christening at King's Cove names Michael Downey and Bridget Long, and Julia Bailey-Coombs's book gives the line from Michael down to John Ambrose.",
+  "facts": [
+   "Born 5 August 1799 and died 11 April 1871, according to his headstone. The note in the cemetery list says it \"stands alone in a cove\".",
+   "Married Bridget Long of Tickle Cove on 2 January 1834.",
+   "He was one of the guardians, the local men the French crews paid to mind their boats and gear over the winter.",
+   "He was born in Newfoundland. John Mannion's card says Ireland. But the 1869 census has two Irish-born people in the cove, and they were Andrew Dunn and Patrick Shelley."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Coachman's Cove headstones",
+    "link": "https://ngb.chebucto.org/Cemetery/cem-coachmans-cv-rc-stb.shtml"
+   },
+   {
+    "label": "The Michael Downey plot",
+    "link": "https://ngb.chebucto.org/Cemetery/cem-coachmans-cv-fam-plot-stb.shtml"
+   },
+   {
+    "label": "Mannion's card, Michael and Bridget's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Mannion's card, Coachman's Cove",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059084.jpg"
+   },
+   {
+    "label": "Newfoundland Quarterly, 2009, p. 45",
+    "link": "https://collections.mun.ca/digital/collection/quarterly/id/41140"
+   },
+   {
+    "label": "Census 1869",
+    "link": "https://collections.mun.ca/digital/collection/cns_tools/id/176668"
+   },
+   {
+    "label": "Directory 1871",
+    "link": "https://ngb.chebucto.org/Directories/L1871/71-coachm.shtml"
+   }
+  ]
+ },
+ {
+  "id": "bridget",
+  "name": "Bridget Long",
+  "dates": "1816 to 1899",
+  "parent_label": "Proved",
+  "why": "Named as Daniel's mother at his christening.",
+  "facts": [
+   "Christened at King's Cove on 19 September 1816. Sarah Mullowney, who married Michael's brother John, was christened there three days later.",
+   "The death register says she was born at Sweet Bay.",
+   "She was 17 when she got married. Michael was 34. The witnesses were William Gale and Mary Kelly.",
+   "Died at Coachman's Cove on 24 August 1899."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Long family",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052791.jpg"
+   },
+   {
+    "label": "Mannion's card, Michael and Bridget's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Deaths 1898 to 1902",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-3-1898-1902-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "daniel",
+  "name": "Daniel Downey",
+  "dates": "1835 to 1918",
+  "parent_label": "Proved",
+  "why": "Named as Francis's father in the priest's register, and in Julia's book.",
+  "facts": [
+   "Christened at King's Cove on 15 January 1835. Thomas Downey was his godfather.",
+   "At 16 he looks to have been godfather to his cousin Thomas, John and Sarah's son.",
+   "Died at Coachman's Cove on 16 January 1918. The register says he was 89. His mother would have been 12, so he wasn't."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Deaths 1915 to 1918",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-7-1915-1918-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "johanna",
+  "name": "Johanna Shea",
+  "dates": "c1837 to 1916",
+  "parent_label": "Proved",
+  "why": "Named as Francis's mother at his christening.",
+  "facts": [
+   "Born at Fogo. She died of typhoid at Baie Verte on 12 March 1916, aged 79.",
+   "Her parents haven't been found."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Deaths 1915 to 1918",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-7-1915-1918-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "francis",
+  "name": "Francis Downey",
+  "dates": "born 1873",
+  "parent_label": "Proved",
+  "why": "Julia's book has it in one line: \"John A - Son of Francis, Son of Daniel, Son of Michael.\"",
+  "facts": [
+   "Christened 31 August 1873. His godfather was John Talbot, from California.",
+   "Married Cecilia McCormack on 16 February 1895. He was 22 and she was 19.",
+   "In September 1915, three years after she died, he set out for East Boston with five of the children: Mary, Vincent, Kathleen, Flora, and Margaret Frances, who was four. The Americans turned them back at Halifax, and again at Yarmouth three days later.",
+   "The border lists say what he looked like: about 5 foot 4, 160 pounds, brown hair and blue eyes.",
+   "By 1921 he was at Coachman's Cove, a widower, next door to John Ambrose.",
+   "He had a cod trap. On a Monday at the end of May 1905 he took 12 quintals out of it, when his wife's brothers only got five out of theirs.",
+   "When and where he died isn't known. He isn't in the Newfoundland death records up to 1968, or in the 1935 or 1945 census."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Marriages 1892 to 1897",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-2-mar-1892-1897-stb.shtml"
+   },
+   {
+    "label": "Francis on the Stephano's list",
+    "link": "https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=paslisandborent&IdNumber=3531865"
+   },
+   {
+    "label": "American list at Halifax, 1915 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/1075/images/m1464_289-0708?pId=1590662"
+   },
+   {
+    "label": "American list at Yarmouth, 1915 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/1075/images/m1464_291-0650?pId=1598024"
+   },
+   {
+    "label": "Border list, Yarmouth, 1915",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:X21Y-DXQ"
+   },
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Evening Herald, 3 June 1905, p. 5",
+    "link": "https://collections.mun.ca/digital/collection/eveherald/id/25632"
+   },
+   {
+    "label": "Julia Bailey-Coombs's book",
+    "link": null
+   }
+  ]
+ },
+ {
+  "id": "cecilia",
+  "name": "Cecilia McCormack",
+  "dates": "c1875 to 1912",
+  "parent_label": "Proved",
+  "why": "She married Francis in 1895, and John Ambrose was born about three years later.",
+  "facts": [
+   "The death register says she was born in Bonavista Bay.",
+   "Five of her brothers and sisters went to Boston.",
+   "Died of tuberculosis on 18 April 1912. The register has her at 37 and the headstone at 38.",
+   "Her headstone is beside John Francis McCormack's."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1892 to 1897",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-2-mar-1892-1897-stb.shtml"
+   },
+   {
+    "label": "Deaths 1911 to 1914",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-6-1911-1914-stb.shtml"
+   },
+   {
+    "label": "Cecilia's headstone",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20Cecilia%20%281912%29%20COC01-1786.htm"
+   }
+  ]
+ },
+ {
+  "id": "ja",
+  "name": "John Ambrose Downey",
+  "dates": "1898 to 1976",
+  "parent_label": "Proved",
+  "why": "Jack is in his house in the 1945 census, aged four, and in Julia's book.",
+  "facts": [
+   "Born 6 October 1898. His headstone says 1900. The 1921 census, his daughter's notice for his 74th birthday and his death notice all make it 1898.",
+   "He offered to go to the First World War in November 1917, at 19. There's no army file for him, so it looks like they turned him down.",
+   "Married Florence Smith at Coachman's Cove on 24 May 1920.",
+   "By 1946 he was the loggers' union's man at Baie Verte. In 1958 he was elected to the first town council.",
+   "They had thirteen: Ambrose Vincent, Bertram, Elias, Aloysius, Florence, Cyril, Madeline, Frances, Harold, Jack, Kathleen, Carmel, and Cecilia, who died at six months.",
+   "Died 7 January 1976. He left seven sons, five daughters, 62 grandchildren and 11 great-grandchildren."
+  ],
+  "sources": [
+   {
+    "label": "Census 1945, Baie Verte",
+    "link": "https://ngb.chebucto.org/Census/C1945/45-baie-verte-wb.shtml"
+   },
+   {
+    "label": "Marriages 1917 to 1920",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-8-mar-1917-1920-stb.shtml"
+   },
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Green Bay News, 27 September 1972, p. 6",
+    "link": "https://collections.mun.ca/digital/collection/cns_news/id/49027"
+   },
+   {
+    "label": "Western Star, 17 January 1976, p. 12",
+    "link": "https://collections.mun.ca/digital/collection/westernstar/id/138162"
+   },
+   {
+    "label": "St. John's Daily Star, 15 November 1917",
+    "link": "https://collections.mun.ca/digital/collection/daily_star/id/14386"
+   },
+   {
+    "label": "Western Star, 24 May 1946",
+    "link": "https://collections.mun.ca/digital/collection/westernstar/id/16713"
+   },
+   {
+    "label": "Daily News, 3 September 1958, p. 16",
+    "link": "https://collections.mun.ca/digital/collection/dailynews/id/20411"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF007/BAV01%20-%20Baie%20Verte%201%20-%20Interdenominational/htmljunk/DOWNEY%2C%20John%20A%20%281976%29%20%26%20Florence%20M%20Smith%20BAV01-1382.htm"
+   },
+   {
+    "label": "Julia Bailey-Coombs's book",
+    "link": null
+   }
+  ]
+ },
+ {
+  "id": "florence",
+  "name": "Florence \"Mae\" Smith",
+  "dates": "1902 to 1990",
+  "parent_label": "Proved",
+  "why": "She's in the same 1945 census household, and in Julia's book.",
+  "facts": [
+   "Born 17 August 1902 at Tilt Cove. Her baptism names Elias and Susanna.",
+   "Died 26 July 1990. She's buried with John Ambrose at Baie Verte."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-bap-01.shtml"
+   },
+   {
+    "label": "Census 1945, Baie Verte",
+    "link": "https://ngb.chebucto.org/Census/C1945/45-baie-verte-wb.shtml"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF007/BAV01%20-%20Baie%20Verte%201%20-%20Interdenominational/htmljunk/DOWNEY%2C%20John%20A%20%281976%29%20%26%20Florence%20M%20Smith%20BAV01-1382.htm"
+   }
+  ]
+ },
+ {
+  "id": "elias",
+  "name": "Elias Smith",
+  "dates": "1871 to 1948",
+  "parent_label": "Proved",
+  "why": "Named as Florence's father at her baptism.",
+  "facts": [
+   "Christened 10 September 1871 at Round Harbour.",
+   "In 1935 he was living at Bishop's Falls with his daughter Madge and her husband William Rideout. He's on their headstone. It has him born in 1878, which is seven years after he was christened."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-bap-01.shtml"
+   },
+   {
+    "label": "Tilt Cove and Round Harbour baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-tilt-cove-meth-bap-1889-1891-p-1-32-tw.shtml"
+   },
+   {
+    "label": "Census 1935, Bishop's Falls",
+    "link": "https://ngb.chebucto.org/Census/C1935/35-bishop-falls-3-tw.shtml"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF016/BIF01%20-%20Bishops%20Falls%201%20-%20multidenominational/htmljunk/RIDEOUT%2C%20William%20%281976%29%20%26%20Madge%20Smith%20%26%20Elias%20BIF01-2486.htm"
+   }
+  ]
+ },
+ {
+  "id": "susanna",
+  "name": "Susanna King",
+  "dates": "c1872 to 1906",
+  "parent_label": "Proved",
+  "why": "Named as Florence's mother at her baptism.",
+  "facts": [
+   "Married Elias at Tilt Cove on 24 October 1892.",
+   "Died in childbirth on 27 March 1906, aged 34."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-bap-01.shtml"
+   },
+   {
+    "label": "Tilt Cove marriages",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-marr-02.shtml"
+   },
+   {
+    "label": "Death register 1906",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-4-1904-1906-tw.shtml"
+   }
+  ]
+ },
+ {
+  "id": "joseph",
+  "name": "Joseph Smith",
+  "dates": "c1846 to 1931",
+  "parent_label": "Proved",
+  "why": "Named as Elias's father at his christening.",
+  "facts": [
+   "Born at Twillingate. Married Elizabeth Moore on 21 March 1869, in Charles Collins's house at Round Harbour.",
+   "Died at King's Point on 12 July 1931, aged 85."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove and Round Harbour baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-tilt-cove-meth-bap-1889-1891-p-1-32-tw.shtml"
+   },
+   {
+    "label": "Marriages 1869",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-marr-01.shtml"
+   },
+   {
+    "label": "King's Point burials",
+    "link": "https://ngb.chebucto.org/Parish/tw/uc-burials-kingspt.shtml"
+   }
+  ]
+ },
+ {
+  "id": "elizmoore",
+  "name": "Elizabeth Moore",
+  "dates": "c1847 to 1897",
+  "parent_label": "Proved",
+  "why": "Named as Elias's mother at his christening.",
+  "facts": [
+   "Died of consumption on 15 March 1897, aged 50."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove and Round Harbour baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-tilt-cove-meth-bap-1889-1891-p-1-32-tw.shtml"
+   },
+   {
+    "label": "Tilt Cove burials",
+    "link": "https://ngb.chebucto.org/Parish/tw/nip-tilt-burial-tw.shtml"
+   }
+  ]
+ },
+ {
+  "id": "johnsmith",
+  "name": "John Smith",
+  "dates": "fisherman",
+  "parent_label": "Proved",
+  "why": "Named as Joseph's father when Joseph remarried in 1900.",
+  "facts": [
+   "Joseph was born at Twillingate, so that's probably where John lived."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove marriages",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-marr-02.shtml"
+   }
+  ]
+ },
+ {
+  "id": "williamking",
+  "name": "William King",
+  "dates": "fisherman",
+  "parent_label": "Proved",
+  "why": "Named as Susanna's father at her wedding.",
+  "facts": [
+   "Only his name is known."
+  ],
+  "sources": [
+   {
+    "label": "Tilt Cove marriages",
+    "link": "https://ngb.chebucto.org/Parish/tw/tiltcv-marr-02.shtml"
+   }
+  ]
+ },
+ {
+  "id": "jfm",
+  "name": "John Francis McCormack",
+  "dates": "c1847 to 1909",
+  "parent_label": "Likely",
+  "why": "No record says outright that Cecilia was his daughter. But his was the only McCormack house in Coachman's Cove the year before she married, their headstones are side by side, and she was a witness when the younger John McCormack got married.",
+  "facts": [
+   "Born at Keels. A planter at Coachman's Cove in 1894.",
+   "At the end of May 1895 his was the only cod trap in the water on the whole French Shore.",
+   "In August 1902 the McCormacks found a woman's body on Belle Isle, and nobody ever worked out who she was. Two weeks later they lost their schooner there, the Freedom, nearly full of fish.",
+   "Died 6 January 1909, aged 62. The paper had him as \"one of the most respected residents of Coachman's Cove\".",
+   "When his son Elias got married in Boston in 1915, he gave his parents as John F. McCormack and Anna Philpot."
+  ],
+  "sources": [
+   {
+    "label": "Directory 1894",
+    "link": "https://ngb.chebucto.org/Directories/M1894/94-coachcv_stb.shtml"
+   },
+   {
+    "label": "His headstone",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/MCCORMACK%2C%20John%20Francis%20%281909%29%20COC01-1785.htm"
+   },
+   {
+    "label": "Cecilia's headstone",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20Cecilia%20%281912%29%20COC01-1786.htm"
+   },
+   {
+    "label": "Marriages 1896 to 1901",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-3-mar-1895-1901-stb.shtml"
+   },
+   {
+    "label": "Death register 1909",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-5-1907-1910-stb.shtml"
+   },
+   {
+    "label": "Daily News, 29 May 1895, p. 4",
+    "link": "https://collections.mun.ca/digital/collection/dailynews/id/278202"
+   },
+   {
+    "label": "Evening Telegram, 16 September 1902",
+    "link": "https://collections.mun.ca/digital/collection/telegram19/id/56901"
+   },
+   {
+    "label": "Free Press, 19 January 1909, p. 2",
+    "link": "https://collections.mun.ca/digital/collection/freepress/id/2539"
+   },
+   {
+    "label": "Elias's wedding, 1915",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:Q28J-D174"
+   }
+  ]
+ },
+ {
+  "id": "anne",
+  "name": "Anne Philpott",
+  "dates": "born 1848",
+  "parent_label": "Likely",
+  "why": "Six records from 1877 to 1920 name her and John McCormack as somebody's parents. Cecilia's own christening hasn't turned up, but she was born in the middle of that family.",
+  "facts": [
+   "In January 1885 they were in St. John's, where St. Patrick's christened their daughter Monica. Their son Patrick's obituary says the family lived there when he was small.",
+   "Born 6 May 1848, according to the online trees. They don't agree on when she died."
+  ],
+  "sources": [
+   {
+    "label": "Patrick's christening, 1877",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:QVJP-8TWG"
+   },
+   {
+    "label": "St. Patrick's baptisms, 1885",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-st-patricks-rc-bap-1884-1885-vol-25-sjc.shtml"
+   },
+   {
+    "label": "Margaret's wedding, 1912",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:Q282-VGWR"
+   },
+   {
+    "label": "James's death, 1914",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:NW5R-KVC"
+   },
+   {
+    "label": "Elias's wedding, 1915",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:Q28J-D174"
+   },
+   {
+    "label": "Elias's death, 1920",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:23TJ-FHJ"
+   },
+   {
+    "label": "Grand Falls Advertiser, 4 February 1959, front page",
+    "link": "https://collections.mun.ca/digital/collection/gfadvertiser/id/17260"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/anne-philpott-24-17cpwm4"
+   }
+  ]
+ },
+ {
+  "id": "james",
+  "name": "James McCormack",
+  "dates": "c1815 to 1886",
+  "parent_label": "Likely",
+  "why": "The 1898 directory tells two John McCormacks apart by calling one of them \"John (Jas\", meaning John, son of James.",
+  "facts": [
+   "Married Rebecca Turner of Keels on 10 November 1838, in the Catholic church at King's Cove.",
+   "They had a son Patrick, who died in Boston in 1921. The record names both of them.",
+   "The years are from the online trees."
+  ],
+  "sources": [
+   {
+    "label": "Directory 1898",
+    "link": "https://ngb.chebucto.org/Directories/M1898/98-coachcv_sb.shtml"
+   },
+   {
+    "label": "Mannion's card, James and Rebecca's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051850.jpg"
+   },
+   {
+    "label": "Patrick McCormack's death, 1921",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:6PFK-2NPV"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/james-mccormick-24-1w2fv02"
+   }
+  ]
+ },
+ {
+  "id": "rebecca",
+  "name": "Rebecca Turner",
+  "dates": "born about 1821",
+  "parent_label": "Likely",
+  "why": "John Francis was born at Keels, and he was the son of a James. James McCormick married Rebecca Turner of Keels in 1838.",
+  "facts": [
+   "Her son Patrick died in Boston in 1921. The clerk there wrote her name down as Tanner.",
+   "In 1859 a Rebecca McCormick was a sponsor beside a Patrick Turner, who'd be her brother."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, James and Rebecca's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051850.jpg"
+   },
+   {
+    "label": "Mannion's card, the Turner women",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051846.jpg"
+   },
+   {
+    "label": "Patrick McCormack's death, 1921",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:6PFK-2NPV"
+   },
+   {
+    "label": "Death register 1909",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-5-1907-1910-stb.shtml"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "patmc",
+  "name": "Patrick McCormack",
+  "dates": "born 1790s",
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [
+   "He and Margaret White were a real couple. They had a son Thomas christened at Bonavista on 20 September 1823.",
+   "In 1834 he was a carpenter there, and he could read and write.",
+   "A Patrick McCormick who died in May 1857, aged 67, has a headstone at Bonavista."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, Patrick and Margaret",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i4%5Ce100049751.jpg"
+   },
+   {
+    "label": "Mannion's card, the 1834 bond",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052518.jpg"
+   },
+   {
+    "label": "Headstone at Bonavista",
+    "link": "https://www.stonepics.com/cds/NF043/BON09%20-%20Bonavista%209%20-%20St%20Josephs%20Catholic/htmljunk/MCCORMICK%2C%20Patrick%20%281857%29%20BON09-2301.htm"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/james-mccormick-24-1w2fv02"
+   }
+  ]
+ },
+ {
+  "id": "margwhite",
+  "name": "Margaret White",
+  "dates": null,
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [
+   "She and Patrick had a son Thomas christened at Bonavista in 1823."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, Patrick and Margaret",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i4%5Ce100049751.jpg"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/james-mccormick-24-1w2fv02"
+   }
+  ]
+ },
+ {
+  "id": "johnturner",
+  "name": "John Turner",
+  "dates": "of Keels, died about 1825",
+  "parent_label": "Likely",
+  "why": "John Mannion's card for the Turner women has Rebecca as John and Johanna's daughter, born 1821.",
+  "facts": [
+   "The Turners were Church of England. John turned Catholic, and he and Johanna were married over again at King's Cove in 1815.",
+   "In October 1831 Johanna went to court to settle his estate. It came to £15."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Turner women",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051846.jpg"
+   },
+   {
+    "label": "Mannion's card, John Turner",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052045.jpg"
+   },
+   {
+    "label": "Mannion's card, the Turners, continued",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051843.jpg"
+   },
+   {
+    "label": "Mannion's card, the 1831 court paper",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052051.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannaryan",
+  "name": "Johanna Ryan",
+  "dates": "died 1874",
+  "parent_label": "Likely",
+  "why": "The same evidence as for John Turner.",
+  "facts": [
+   "She married again on 20 August 1826, to Robert Walsh of Keels. The court paper from 1831 has her as Joanna Walsh, John Turner's widow.",
+   "Her son John Walsh looks to be the nephew who was executor for John J. Walsh, on Jenita's side of the tree.",
+   "Her brother Patrick married John Turner's sister Elizabeth. In 1864 her brother David left her £20.",
+   "Online trees have her born in 1790. It was probably about 1785. She had a son christened as a grown man in 1821 and a baby in 1830. Her death date is from the trees too."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Turner women",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051846.jpg"
+   },
+   {
+    "label": "Mannion's card, the 1831 court paper",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052051.jpg"
+   },
+   {
+    "label": "Mannion's card, the 1826 wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052025.jpg"
+   },
+   {
+    "label": "David Ryan's will",
+    "link": "https://ngb.chebucto.org/Wills/ryan-david-3-60.shtml"
+   },
+   {
+    "label": "John Walsh's will",
+    "link": "https://ngb.chebucto.org/Wills/walsh-john-2-480.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/johanna-ryan-24-lkhw7k"
+   }
+  ]
+ },
+ {
+  "id": "wturner",
+  "name": "William Turner",
+  "dates": "at Keels by 1765",
+  "parent_label": "Likely",
+  "why": "John Mannion made cards for the Keels families, and he has John as a son of William and Rebecca.",
+  "facts": [
+   "Mannion thought he was from Hampshire in England, probably around Christchurch.",
+   "He built his fishing room at Keels about 1765 and still had it in August 1805. The next room along was Abraham Hobbs's.",
+   "Some trees say he died in 1801. That was probably his son William, who has a headstone at Keels. The transcript has the stone as 1807, aged 38, and Mannion has it as 1801."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Turners of Keels",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051845.jpg"
+   },
+   {
+    "label": "Mannion's card, the Turners, continued",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051843.jpg"
+   },
+   {
+    "label": "Fishing rooms, 1805",
+    "link": "https://ngb.chebucto.org/Census/Fish-Rooms/bon_1805.shtml"
+   },
+   {
+    "label": "Keels headstones",
+    "link": "https://ngb.chebucto.org/Cemetery/cem-keels-ang-bon.shtml"
+   }
+  ]
+ },
+ {
+  "id": "rhobbs",
+  "name": "Rebecca Hobbs",
+  "dates": "of Keels",
+  "parent_label": "Likely",
+  "why": "The same cards as for William Turner.",
+  "facts": [
+   "Mannion has the Hobbses fishing at Keels from the 1710s. He thought they were from Christchurch too."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Turners of Keels",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051845.jpg"
+   },
+   {
+    "label": "Mannion's card, the Hobbses",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051636.jpg"
+   },
+   {
+    "label": "Fishing rooms, 1805",
+    "link": "https://ngb.chebucto.org/Census/Fish-Rooms/bon_1805.shtml"
+   }
+  ]
+ },
+ {
+  "id": "pryan",
+  "name": "Patrick Ryan Senior",
+  "dates": "c1748 to 1827",
+  "parent_label": "Likely",
+  "why": "David Ryan of King's Cove left £20 in 1864 \"to my sister Johana Walsh of Keels\". Patrick's was the only Ryan room at King's Cove in 1805. John Mannion came to the same answer on his own.",
+  "facts": [
+   "Born in Ireland. Mannion has him in Trinity Bay first, at Ryder's Harbour and Trinity.",
+   "In 1805 he held room 40 at King's Cove. He'd built it himself, on broken ground on a hill.",
+   "\"Departed this life on the 26th October 1827, aged 79 years.\" The headstone is still standing."
+  ],
+  "sources": [
+   {
+    "label": "David Ryan's will",
+    "link": "https://ngb.chebucto.org/Wills/ryan-david-3-60.shtml"
+   },
+   {
+    "label": "Mannion's card, the Ryans",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052037.jpg"
+   },
+   {
+    "label": "Mannion's card, the Ryans of Keels",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052039.jpg"
+   },
+   {
+    "label": "Fishing rooms, 1805",
+    "link": "https://ngb.chebucto.org/Census/Fish-Rooms/bon_1805.shtml"
+   },
+   {
+    "label": "Patrick's headstone",
+    "link": "https://www.stonepics.com/cds/NF040/KIC02%20-%20Kings%20Cove%202%20-%20Catholic%2C%20new/htmljunk/RYAN%2C%20Patrick%20%281827%29%20KIC02-7349.htm"
+   }
+  ]
+ },
+ {
+  "id": "mryan",
+  "name": "Mary Ryan",
+  "dates": "c1757 to 1820",
+  "parent_label": "Likely",
+  "why": "She's buried beside Patrick as his wife.",
+  "facts": [
+   "Died 9 July 1820, aged 63. They'd have married about 1777.",
+   "Online trees say she was born an Aylward. The Aylwards had room 39 at King's Cove, right beside Patrick's."
+  ],
+  "sources": [
+   {
+    "label": "Mary's headstone",
+    "link": "https://www.stonepics.com/cds/NF040/KIC02%20-%20Kings%20Cove%202%20-%20Catholic%2C%20new/htmljunk/RYAN%2C%20Mary%20%281820%29%20KIC02-7348.htm"
+   },
+   {
+    "label": "Mannion's card, the Ryans",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052037.jpg"
+   },
+   {
+    "label": "Fishing rooms, 1805",
+    "link": "https://ngb.chebucto.org/Census/Fish-Rooms/bon_1805.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/johanna-ryan-24-lkhw7k"
+   }
+  ]
+ },
+ {
+  "id": "jphil",
+  "name": "John Philpott",
+  "dates": "married 1846",
+  "parent_label": "Likely",
+  "why": "No record says it outright. But John McCormack was at Indian Arm when the Philpotts lived there, both families ended up at Coachman's Cove, and two of the McCormack boys had the same names as two of the Philpott men, Andrew and Elias. There was at least one other Philpott house at Indian Arm, so it isn't certain.",
+  "facts": [
+   "Married Elizabeth Mullowney on 26 October 1846.",
+   "They had children christened at Indian Arm in 1864 and 1869.",
+   "The online trees have him dying in 1895. A John Philpott did die at King's Cove that January, but John Mannion thought that one was married to Joanna Heaney.",
+   "The Philpotts were English and were at Bonavista by 1786. The highest hill in Keels is Philpotts Hill."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, John and Elizabeth's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052818.jpg"
+   },
+   {
+    "label": "Mannion's card, the Philpott family tree",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052356.jpg"
+   },
+   {
+    "label": "Mannion's card, the Philpotts",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052815.jpg"
+   },
+   {
+    "label": "Indian Arm baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/bon-bap-019.shtml"
+   },
+   {
+    "label": "Indian Arm marriages",
+    "link": "https://ngb.chebucto.org/Parish/bon/bon-marr-09.shtml"
+   },
+   {
+    "label": "Mannion's card, John Philpott and Joanna Heaney",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052928.jpg"
+   },
+   {
+    "label": "Bonavista baptisms 1776 to 1804",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-bap-1776-1804-p-1-25-bon.shtml"
+   },
+   {
+    "label": "Bonavista deaths, 1895",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-2-1894-1897-bon.shtml"
+   }
+  ]
+ },
+ {
+  "id": "emull",
+  "name": "Elizabeth Mullowney",
+  "dates": "c1824 to 1901",
+  "parent_label": "Likely",
+  "why": "The same evidence as for John.",
+  "facts": [
+   "Buried at Coachman's Cove. Her sons Andrew and Elias put up the stone: died 8 October 1901, aged 77."
+  ],
+  "sources": [
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/PHILPOT%2C%20Elizabeth%20%281901%29%20COC01-0856.htm"
+   },
+   {
+    "label": "Mannion's card, John and Elizabeth's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052818.jpg"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/elizabeth-f-mullowney-24-vxbhv"
+   }
+  ]
+ },
+ {
+  "id": "andrew",
+  "name": "Andrew Mullowney",
+  "dates": "alive in 1868",
+  "parent_label": "Likely",
+  "why": "The only Elizabeth Mullowney in the King's Cove register of anything like the right age is Betsy, christened to Andrew and Anne in March 1827. Elizabeth called a son Andrew. Her headstone makes her about three years older than Betsy.",
+  "facts": [
+   "Married Ann Prince of Tickle Cove on 10 April 1825, with Thomas Mullowney as a witness.",
+   "Trees say he died in 1863. He buried his wife Ann in December 1868."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Ann's headstone",
+    "link": "https://www.stonepics.com/cds/NF040/OPH02%20-%20Open%20Hall%202%20-%20Catholic/htmljunk/MULLOWNEY%2C%20Ann%20%281868%29%20OPH02-0629.htm"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/andrew-mullowney-24-1ff3s8l"
+   }
+  ]
+ },
+ {
+  "id": "annprince",
+  "name": "Ann Prince",
+  "dates": "died 1868",
+  "parent_label": "Likely",
+  "why": "The same christening as for Andrew.",
+  "facts": [
+   "She was taken into the Catholic church the day before she married.",
+   "Died 13 December 1868. Andrew put up the stone at Open Hall. It says she was 56, which would make her 13 when they married, so either the stone is wrong or she was his second Ann."
+  ],
+  "sources": [
+   {
+    "label": "Ann's headstone",
+    "link": "https://www.stonepics.com/cds/NF040/OPH02%20-%20Open%20Hall%202%20-%20Catholic/htmljunk/MULLOWNEY%2C%20Ann%20%281868%29%20OPH02-0629.htm"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Mannion's card, King's Cove converts",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052447.jpg"
+   }
+  ]
+ },
+ {
+  "id": "thomasm",
+  "name": "Thomas Mullowney",
+  "dates": "c1773 to 1865",
+  "parent_label": "Proved",
+  "why": "Sarah's christening at King's Cove names him as her father.",
+  "facts": [
+   "Married Elizabeth Cullimore at King's Cove on 22 September 1816, the same day Sarah was christened.",
+   "Died 5 February 1865, aged 92. He has a headstone at Open Hall.",
+   "Online trees say he was born on a ship called the Irish Maid in September 1775, on the way from Ireland. His headstone makes it about 1773.",
+   "A lead: an Andrew Molloney, blacksmith, had a fishing room at Trinity and a daughter Winefride christened there in 1773. Andrew and Winifred are both names in Thomas's family."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF040/OPH02%20-%20Open%20Hall%202%20-%20Catholic/htmljunk/MULLOWNEY%2C%20Thomas%20%281865%29%20OPH02-0636.htm"
+   },
+   {
+    "label": "Trinity marriages",
+    "link": "https://ngb.chebucto.org/Parish/tb/tb-1757-mar.shtml"
+   },
+   {
+    "label": "Trinity baptisms",
+    "link": "https://ngb.chebucto.org/Parish/tb/tb-1770-bap.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/thomas-mullowney-24-htgw7t"
+   }
+  ]
+ },
+ {
+  "id": "ecull",
+  "name": "Elizabeth Cullimore",
+  "dates": null,
+  "parent_label": "Proved",
+  "why": "Sarah's christening names her as the mother.",
+  "facts": [
+   "On 22 September 1816 she was received into the Catholic church, married Thomas and had Sarah christened, all at King's Cove."
+  ],
+  "sources": [
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   }
+  ]
+ },
+ {
+  "id": "thomasm2",
+  "name": "Thomas Mullowney",
+  "dates": "c1773 to 1865",
+  "parent_label": "Likely",
+  "why": "He was a witness at Andrew's wedding in 1825, and he and a Betsy Mullowney were sponsors for Andrew's daughter two years later.",
+  "facts": [
+   "He's Jenita's ancestor too, and that line is stronger. Only one step in it isn't proved.",
+   "Died 5 February 1865, aged 92. He has a headstone at Open Hall."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF040/OPH02%20-%20Open%20Hall%202%20-%20Catholic/htmljunk/MULLOWNEY%2C%20Thomas%20%281865%29%20OPH02-0636.htm"
+   }
+  ]
+ },
+ {
+  "id": "ecull2",
+  "name": "Elizabeth Cullimore",
+  "dates": null,
+  "parent_label": "Online tree only",
+  "why": "No record says it yet. She and Thomas only married in the Catholic church in 1816, when Andrew was nearly grown, so he could be hers or an earlier wife's.",
+  "facts": [
+   "Jenita's ancestor too, and that line is stronger. Only one step in it isn't proved."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/thomas-mullowney-24-htgw7t"
+   }
+  ]
+ },
+ {
+  "id": "wmull",
+  "name": "William Mullowney",
+  "dates": null,
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [
+   "A William and Sarah Malony of Trinity buried a grown son in 1804. Nothing ties them to Thomas."
+  ],
+  "sources": [
+   {
+    "label": "Trinity burials",
+    "link": "https://ngb.chebucto.org/Parish/tb/ang-burials-1786-1815-tb.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/thomas-mullowney-24-htgw7t"
+   }
+  ]
+ },
+ {
+  "id": "scrowly",
+  "name": "Sarah Crowly",
+  "dates": null,
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [],
+  "sources": [
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/thomas-mullowney-24-htgw7t"
+   }
+  ]
+ },
+ {
+  "id": "tdowney",
+  "name": "Thomas Downey",
+  "dates": "at Bonavista by 1789",
+  "parent_label": "Likely",
+  "why": "No record names the parents of Michael, John or Margaret. But Thomas and Margaret are the only Downey couple on record in Bonavista Bay early enough, and the same few families keep turning up around all of them.",
+  "facts": [
+   "He married Margaret Kelly at Bonavista on 14 January 1789. The register online has him as Dominey. John Mannion read the same line as Downey, and the same minister wrote Honor Downey as \"Domney\" when she married William Gale in 1809.",
+   "In August 1803 he was a witness at a Bonavista wedding, beside a Mary Kelly.",
+   "William Gale was a witness when Michael married in 1834.",
+   "Michael was born in Newfoundland in 1799, so there had to be a Downey couple here by then. John Mannion's card for the Tickle Cove Downeys calls it a Bonavista name.",
+   "One thing cuts against it. John and Margaret were born about 1811, which is 22 years after the wedding.",
+   "Some online trees make Michael's parents Daniel Downey and Catherine Murphy. No record of that couple has turned up.",
+   "There's still a Downey's Lane in Bonavista. Which Downey it's named for isn't known."
+  ],
+  "sources": [
+   {
+    "label": "Bonavista marriages 1786 to 1812",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-mar-1786-1812-p-1-24-bon.shtml"
+   },
+   {
+    "label": "Mannion's card, the 1789 wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052729.jpg"
+   },
+   {
+    "label": "Mannion's card, Thomas Downey of Bonavista",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100053289.jpg"
+   },
+   {
+    "label": "Marriages 1799 to 1811",
+    "link": "https://ngb.chebucto.org/Parish/stj/basilica-mar-1799-1811-sjcity.shtml"
+   },
+   {
+    "label": "Mannion's card, Michael and Bridget's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Mannion's card, Coachman's Cove",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059084.jpg"
+   },
+   {
+    "label": "Mannion's card, the Downeys of Tickle Cove",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052730.jpg"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/michael-downey-24-4jq2w6"
+   },
+   {
+    "label": "Map of Bonavista",
+    "link": "https://www.townofbonavista.com/_files/ugd/0839d2_3cdfa73379d04f0dba82ffb0f9c518df.pdf"
+   }
+  ]
+ },
+ {
+  "id": "mike",
+  "name": "Mike Antle",
+  "dates": "1915 to 1990",
+  "parent_label": "Proved",
+  "why": "Jenita's sister's obituary and Julia's book both name Mike and Louise.",
+  "facts": [
+   "Michael T. Antle, born 26 September 1915, died 4 January 1990.",
+   "He played the accordion, and so does Jenita. He's very likely the Michael Antle of Fleur de Lys who won his region in the 1974 folk arts contest, at 58."
+  ],
+  "sources": [
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/FDL03%20-%20Fleur%20de%20Lys%203%20-%20city/htmljunk/ANTLE%2C%20Michael%20T%20%281990%29%20%26%20Louise%20M%20%281989%29%20FDL03-1695.htm"
+   },
+   {
+    "label": "Obituaries, April 2005",
+    "link": "https://ngb.chebucto.org/Newspaper-Obits/nw-obit-apr05.shtml"
+   },
+   {
+    "label": "Julia Bailey-Coombs's book",
+    "link": null
+   },
+   {
+    "label": "Daily News, 23 August 1974, p. 4",
+    "link": "https://collections.mun.ca/digital/collection/dailynews/id/306256"
+   },
+   {
+    "label": "Evening Telegram, 26 August 1974, p. 4",
+    "link": "https://collections.mun.ca/digital/collection/telegram21/id/286177"
+   }
+  ]
+ },
+ {
+  "id": "louise",
+  "name": "Louise Walsh",
+  "dates": "1915 to 1989",
+  "parent_label": "Proved",
+  "why": "Jenita's sister's obituary and Julia's book both name Mike and Louise.",
+  "facts": [
+   "Born 23 April 1915, died 24 November 1989. She and Mike share a headstone at Fleur de Lys.",
+   "One of twelve. The others were Arthur, Joseph, Mary, Alphonsus, Clara, Margaret, Elizabeth Ann, John, Florence, Genevieve and Angela."
+  ],
+  "sources": [
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/FDL03%20-%20Fleur%20de%20Lys%203%20-%20city/htmljunk/ANTLE%2C%20Michael%20T%20%281990%29%20%26%20Louise%20M%20%281989%29%20FDL03-1695.htm"
+   },
+   {
+    "label": "Obituaries, April 2005",
+    "link": "https://ngb.chebucto.org/Newspaper-Obits/nw-obit-apr05.shtml"
+   },
+   {
+    "label": "Julia Bailey-Coombs's book",
+    "link": null
+   },
+   {
+    "label": "Margaret Bailey's obituary, 2012",
+    "link": "https://www.sunsetmemorial.ca/obituaries/margaret-bailey"
+   },
+   {
+    "label": "John Walsh's obituary, 2014",
+    "link": "https://www.cauls.ca/obituaries/john-walsh-2014"
+   }
+  ]
+ },
+ {
+  "id": "patrick",
+  "name": "Patrick Antle",
+  "dates": "1871 to 1945",
+  "parent_label": "Proved",
+  "why": "Mike is in his house in the 1921 census.",
+  "facts": [
+   "At Fleur de Lys by 1898, and nobody knew where he'd come from. The family rumour was that his real name was \"Mulcalhy or a Gear\".",
+   "His mother was a Gear. Mulcahy was the maiden name of another Fleur de Lys grandmother, Elizabeth Barrett, and it seems to have wandered into his story.",
+   "Married Elizabeth Traverse on 8 January 1900, aged 28.",
+   "He looks to be the Patrick Antle who was put on the Catholic school board in 1912 and was secretary of the Fleur de Lys fishermen's union for 1917.",
+   "Died 7 March 1945, according to an online tree."
+  ],
+  "sources": [
+   {
+    "label": "Census 1921, Fleur de Lys",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-fleur-d-lys-stb.shtml"
+   },
+   {
+    "label": "Marriages 1896 to 1901",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-3-mar-1895-1901-stb.shtml"
+   },
+   {
+    "label": "Carbonear marriages",
+    "link": "https://ngb.chebucto.org/Parish/car/st-pats-rc-mar-1850-1899-car.shtml"
+   },
+   {
+    "label": "Carbonear Catholic baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-car-rc-bap-1870-1878-car.shtml"
+   },
+   {
+    "label": "Evening Chronicle, 6 November 1912, p. 5",
+    "link": "https://collections.mun.ca/digital/collection/evechronicle/id/10087"
+   },
+   {
+    "label": "Mail and Advocate, 27 December 1916, p. 6",
+    "link": "https://collections.mun.ca/digital/collection/eveadvocate/id/24663"
+   },
+   {
+    "label": "All of the Antles in NF, 1999",
+    "link": "https://bodie.ca/AntleNF/database.htm"
+   }
+  ]
+ },
+ {
+  "id": "etrav",
+  "name": "Elizabeth Traverse",
+  "dates": "1877 to 1922",
+  "parent_label": "Proved",
+  "why": "Mike is in her house in the 1921 census.",
+  "facts": [
+   "Born at Goose Cove. Died in childbirth on 26 January 1922, aged 45."
+  ],
+  "sources": [
+   {
+    "label": "Census 1921, Fleur de Lys",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-fleur-d-lys-stb.shtml"
+   },
+   {
+    "label": "Marriages 1896 to 1901",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-3-mar-1895-1901-stb.shtml"
+   },
+   {
+    "label": "Death register 1922",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-8-1919-1922-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "robert",
+  "name": "Robert Antle",
+  "dates": "of Carbonear",
+  "parent_label": "Likely",
+  "why": "About 95% sure. A Patrick was born to Robert and Bridget at Carbonear on 18 March 1871. The Fleur de Lys Patrick was 28 in January 1900, was born in March at Carbonear, was Catholic, and called three of his children Robert, Bridget and Thomas. A DNA match to the Gears of Carbonear would settle it.",
+  "facts": [
+   "Married Bridget Gear at Carbonear on 26 November 1870."
+  ],
+  "sources": [
+   {
+    "label": "Carbonear marriages",
+    "link": "https://ngb.chebucto.org/Parish/car/st-pats-rc-mar-1850-1899-car.shtml"
+   },
+   {
+    "label": "Carbonear Catholic baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-car-rc-bap-1870-1878-car.shtml"
+   },
+   {
+    "label": "Census 1921, Fleur de Lys",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-fleur-d-lys-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "bgear",
+  "name": "Bridget Gear",
+  "dates": "of Carbonear",
+  "parent_label": "Likely",
+  "why": "The same christening. She's the Gear in the rumour.",
+  "facts": [
+   "Peter Gear was a witness at her wedding."
+  ],
+  "sources": [
+   {
+    "label": "Carbonear marriages",
+    "link": "https://ngb.chebucto.org/Parish/car/st-pats-rc-mar-1850-1899-car.shtml"
+   },
+   {
+    "label": "Carbonear Catholic baptisms",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-car-rc-bap-1870-1878-car.shtml"
+   }
+  ]
+ },
+ {
+  "id": "rantle",
+  "name": "Robert Antle",
+  "dates": "at Carbonear by 1827",
+  "parent_label": "Likely",
+  "why": "Nothing says outright that Robert was his son. But it's the same name, the same town and the same church. And in the 1830s one man, Matthew McKee, was godfather to one of his boys and to one of the Gears.",
+  "facts": [
+   "Married Mary Summers at Harbour Grace on 6 November 1827.",
+   "In May 1831 he was on the government's list to get two acres at Carbonear.",
+   "They were Catholics by 1835, and lived at Blow Me Down, near Carbonear.",
+   "John Mannion marked him as English. There was a big Antle family at Brigus, so that's the next place to look."
+  ],
+  "sources": [
+   {
+    "label": "Harbour Grace marriages, grooms",
+    "link": "https://ngb.chebucto.org/Parish/hg/st-pauls-ang-mar-grooms-1-hg.shtml"
+   },
+   {
+    "label": "Keith Matthews's note of the wedding",
+    "link": "https://bodie.ca/AntleNF/Source/src406.htm"
+   },
+   {
+    "label": "Royal Gazette, 10 May 1831, supplement",
+    "link": "https://collections.mun.ca/digital/collection/royalgazette/id/2177"
+   },
+   {
+    "label": "Mannion's card, Robert Antle and Mary Summers",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i4%5Ce100040051.jpg"
+   },
+   {
+    "label": "Mannion's card, Thomas Gear of Perry's Cove",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i4%5Ce100041654.jpg"
+   }
+  ]
+ },
+ {
+  "id": "msummers",
+  "name": "Mary Summers",
+  "dates": "of Clown's Cove",
+  "parent_label": "Likely",
+  "why": "The same evidence as for Robert.",
+  "facts": [
+   "When William Summers of Clown's Cove got married in 1832, his witness was a Robert Antill. That looks like her brother and her husband."
+  ],
+  "sources": [
+   {
+    "label": "Harbour Grace marriages, brides",
+    "link": "https://ngb.chebucto.org/Parish/hg/st-pauls-ang-mar-brides-2-hg.shtml"
+   },
+   {
+    "label": "Keith Matthews's note of the wedding",
+    "link": "https://bodie.ca/AntleNF/Source/src406.htm"
+   },
+   {
+    "label": "Mannion's card, Robert Antle and Mary Summers",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i4%5Ce100040051.jpg"
+   },
+   {
+    "label": "Harbour Grace marriages 1831 to 1838",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-registration-hbr-grace-ce-mar-1831-1838-p-1-26-hg.shtml"
+   }
+  ]
+ },
+ {
+  "id": "rtrav",
+  "name": "Robert Traverse",
+  "dates": "c1845 to 1914",
+  "parent_label": "Likely",
+  "why": "Elizabeth's witness at her wedding was Teresa Traverse, and Robert and Teresa were a couple at Fleur de Lys.",
+  "facts": [
+   "Born at Small Point, Conception Bay. Died at Fleur de Lys on 15 November 1914, aged 69.",
+   "John Traverse, on Louise's side, came from the same village of about a hundred people. The online trees have them as brothers."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1896 to 1901",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-3-mar-1895-1901-stb.shtml"
+   },
+   {
+    "label": "Births 1895 to 1897",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-1895-1897-611749-612590-birth-stb.shtml"
+   },
+   {
+    "label": "Deaths 1911 to 1914",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-6-1911-1914-stb.shtml"
+   },
+   {
+    "label": "Death register 1926",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-9-1923-1926-stb.shtml"
+   },
+   {
+    "label": "Kingston's history",
+    "link": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/baccalieutrail/historykingston.htm"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/robert-traverse-24-1spdg1b"
+   }
+  ]
+ },
+ {
+  "id": "eward",
+  "name": "Ellen Ward",
+  "dates": "died 1883?",
+  "parent_label": "Online tree only",
+  "why": "Online trees say she was Robert's first wife.",
+  "facts": [
+   "An Ellen Traverse who died 4 August 1883, aged 23, has a headstone at Coachman's Cove.",
+   "There was a Catholic Ward family at Goose Cove, where Elizabeth was born."
+  ],
+  "sources": [
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/TRAVERSE%2C%20Ellen%20%281883%29%20COC01-0874.htm"
+   },
+   {
+    "label": "Deaths 1892 to 1898",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-2-1892-1898-stb.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/robert-traverse-24-1spdg1b"
+   }
+  ]
+ },
+ {
+  "id": "jtsmall",
+  "name": "John Traverse",
+  "dates": "c1825 to 1905",
+  "parent_label": "Online tree only",
+  "why": "Online trees make him the father of both Robert and John. If that's right, Mike and Louise were second cousins.",
+  "facts": [
+   "Lived at Small Point, Conception Bay. Died 12 September 1905, aged 80.",
+   "A John Travers of Small Point got married for the first time in 1869. If that was him, Robert and John were born too early to be his."
+  ],
+  "sources": [
+   {
+    "label": "Death register 1905",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-4-1904-1906-bdv.shtml"
+   },
+   {
+    "label": "Northern Bay marriages",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-northern-bay-rc-mar-1838-1891-p-1-91-bdv.shtml"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/robert-traverse-24-1spdg1b"
+   }
+  ]
+ },
+ {
+  "id": "smurphy",
+  "name": "Sera Murphy",
+  "dates": null,
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [],
+  "sources": [
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/robert-traverse-24-1spdg1b"
+   }
+  ]
+ },
+ {
+  "id": "rtravers",
+  "name": "Robert Travers",
+  "dates": "married 1825",
+  "parent_label": "Likely",
+  "why": "He's the only Travers on the voters' list for Upper Small Point in 1835, and there wasn't one in 1832. John was born there about the year he got married.",
+  "facts": [
+   "Married Mary King at Blackhead on 3 March 1825. They had William in 1833 and Thomas in 1835.",
+   "That was in the Methodist church and the later Traverses were Catholic, so there's some room for doubt."
+  ],
+  "sources": [
+   {
+    "label": "Blackhead marriages",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-blackhead-meth-mar-1816-1843-p-1-40-bdv.shtml"
+   },
+   {
+    "label": "Voters' list, 1832",
+    "link": "https://ngb.chebucto.org/Lists/1832vl-up-small-pt-bdv.shtml"
+   },
+   {
+    "label": "Voters' list, 1835",
+    "link": "https://ngb.chebucto.org/Lists/1835vl-swesternbaydivision-bdv.shtml"
+   },
+   {
+    "label": "Harbour Grace baptisms 1830 to 1835",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-hbr-grace-ang-bap-1830-1835-p-1-25-hg.shtml"
+   },
+   {
+    "label": "Harbour Grace baptisms 1835 to 1840",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-hbr-grace-ang-bap-1835-1840-p-26-50-hg.shtml"
+   }
+  ]
+ },
+ {
+  "id": "mking",
+  "name": "Mary King",
+  "dates": "of Small Point",
+  "parent_label": "Likely",
+  "why": "The same evidence as for Robert Travers.",
+  "facts": [
+   "The Kings were at Upper Small Point from the 1790s. It's called Kingston now, after them."
+  ],
+  "sources": [
+   {
+    "label": "Blackhead marriages",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-blackhead-meth-mar-1816-1843-p-1-40-bdv.shtml"
+   },
+   {
+    "label": "Harbour Grace baptisms 1830 to 1835",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-hbr-grace-ang-bap-1830-1835-p-1-25-hg.shtml"
+   },
+   {
+    "label": "Kingston, Discover the Heritage of the Baccalieu Trail",
+    "link": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/baccalieutrail/kingston.htm"
+   }
+  ]
+ },
+ {
+  "id": "david",
+  "name": "David Walsh",
+  "dates": "1889 to 1969",
+  "parent_label": "Proved",
+  "why": "Louise is in his house in the 1921 and 1935 censuses.",
+  "facts": [
+   "Born 14 May 1889 at Fleur de Lys, died 26 December 1969.",
+   "His headstone has \"Thy will be done\" carved in an open book.",
+   "He and Alice had twelve children. They lost their son Alphonsus in uniform in March 1942. Angela, the last of the twelve, died in April 2026, aged 90."
+  ],
+  "sources": [
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Census 1935, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1935/35-coachmans-cv-wb.shtml"
+   },
+   {
+    "label": "Marriages 1909 to 1912",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-6-mar-1909-1912-stb.shtml"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/WALSH%2C%20David%20%281969%29%20COC01-1743.htm"
+   },
+   {
+    "label": "Canadian Virtual War Memorial",
+    "link": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/679841"
+   },
+   {
+    "label": "Angela Walsh's obituary, 2026",
+    "link": "https://www.sunsetmemorial.ca/obituaries/angela-walsh"
+   }
+  ]
+ },
+ {
+  "id": "alice",
+  "name": "Alice Traverse",
+  "dates": "c1890 to 1965",
+  "parent_label": "Proved",
+  "why": "Louise is in her house in the 1921 and 1935 censuses.",
+  "facts": [
+   "Born at Coachman's Cove, according to her death certificate at The Rooms.",
+   "Married David at Coachman's Cove on 11 September 1911.",
+   "Died 20 March 1965, aged 74. Her headstone says \"We shall meet again\"."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1909 to 1912",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-6-mar-1909-1912-stb.shtml"
+   },
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/WALSH%2C%20Alice%20%281965%29%20COC01-1742.htm"
+   }
+  ]
+ },
+ {
+  "id": "jlouis",
+  "name": "John Louis Walsh",
+  "dates": "c1846 to 1916",
+  "parent_label": "Likely",
+  "why": "David was born in the gap between two registers, so there's no christening. But John Louis and Mary had children at Fleur de Lys from 1873 to 1893, and one of the two witnesses at David's wedding was a Mary F. Walsh. Their daughter Mary Frances was 18. John Louis had two brothers in the harbour, so it isn't certain.",
+  "facts": [
+   "A John Walsh was one of the three guardians for the French at Fleur de Lys in 1872. That was him or an older John Walsh.",
+   "Died 19 January 1916, aged 70."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Births 1892 to 1895",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-birth-1892-1895-620001-634463-stb.shtml"
+   },
+   {
+    "label": "Marriages 1909 to 1912",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-6-mar-1909-1912-stb.shtml"
+   },
+   {
+    "label": "Marriages 1917 to 1920",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-8-mar-1917-1920-stb.shtml"
+   },
+   {
+    "label": "Deaths 1915 to 1918",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-7-1915-1918-stb.shtml"
+   },
+   {
+    "label": "Fishery table, 1872",
+    "link": "https://collections.mun.ca/digital/collection/h_assembly/id/131970"
+   }
+  ]
+ },
+ {
+  "id": "mdobbin",
+  "name": "Mary Frances Dobbin",
+  "dates": "c1852 to 1915",
+  "parent_label": "Likely",
+  "why": "The same evidence as for John Louis. Her father was a David, too.",
+  "facts": [
+   "A ballad about the Greenland sealing disaster of 1898 was \"Composed by Mrs. John Walsh, Fleur de Lys\". That was her or the other Mrs. John Walsh, whose name was Bridget.",
+   "Died at Fleur de Lys on 23 January 1915, aged 62."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Births 1892 to 1895",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-birth-1892-1895-620001-634463-stb.shtml"
+   },
+   {
+    "label": "Marriages 1909 to 1912",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-6-mar-1909-1912-stb.shtml"
+   },
+   {
+    "label": "Deaths 1915 to 1918",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-7-1915-1918-stb.shtml"
+   },
+   {
+    "label": "Ballads and Sea Songs of Newfoundland, 1933, p. 299",
+    "link": "https://collections.mun.ca/digital/collection/cns/id/52854"
+   }
+  ]
+ },
+ {
+  "id": "jjwalsh",
+  "name": "John J. Walsh",
+  "dates": "died 1862",
+  "parent_label": "Likely",
+  "why": "His will has a son John under 21 in 1861, which fits John Louis, and a daughter Martina. A John Louis Walsh and a Martina Walsh were sponsors together in 1865.",
+  "facts": [
+   "He's almost certainly the John Walsh of Keels who married a Downey of Bonavista on 28 October 1830. John Mannion couldn't place that John, but he thought he was a brother of Robert Walsh of Keels. The will has a brother Robert with a son at Keels.",
+   "On the French Shore by 1853, and a planter at Fleur de Lys when he made his will. Trees say he was born at Keels in 1804.",
+   "His will is one of the best things in the whole tree. It's in the stories below."
+  ],
+  "sources": [
+   {
+    "label": "John Walsh's will",
+    "link": "https://ngb.chebucto.org/Wills/walsh-john-2-480.shtml"
+   },
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Mannion's card, the 1830 wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052057.jpg"
+   },
+   {
+    "label": "Mannion's card, John Walsh and his brothers",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052056.jpg"
+   },
+   {
+    "label": "Online trees",
+    "link": "https://www.ancestry.ca/genealogy/records/john-j-walsh-24-2n7cpyp"
+   }
+  ]
+ },
+ {
+  "id": "mdowney",
+  "name": "Margaret Downey",
+  "dates": "c1811 to 1892",
+  "parent_label": "Likely",
+  "why": "She's his wife in the priest's register in 1853 and in his will.",
+  "facts": [
+   "Probably another sister of Michael and John. When John Walsh of Keels married in 1830, his bride was a Downey of Bonavista and Thomas Downey was a witness. The card for that wedding has her as Mary.",
+   "Died at Fleur de Lys on 26 February 1892, aged 81."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "John Walsh's will",
+    "link": "https://ngb.chebucto.org/Wills/walsh-john-2-480.shtml"
+   },
+   {
+    "label": "Mannion's card, the 1830 wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052057.jpg"
+   },
+   {
+    "label": "Death register 1892",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-1-1891-1892-stb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "ddobbin",
+  "name": "David Dobbin",
+  "dates": "1817 to 1900",
+  "parent_label": "Likely",
+  "why": "About 95% sure. He had a daughter Mary, born in 1851, which is right for Mary Frances. And the Dobbins around Coachman's Cove in the 1870s were his children. Richard lived near him later on in St. John's, twice, and Sarah's death record in Idaho names him.",
+  "facts": [
+   "Dobbin the Diver. He went down to more than 50 wrecks, and hardly anybody in Newfoundland hadn't heard of him.",
+   "Born at St. Mary's on 25 October 1817. Married Eliza Burke there on 1 February 1845.",
+   "By 1871 he was working at the mine in Tilt Cove. That's what brought the family north.",
+   "Died in St. John's on 2 July 1900. The clerk wrote down 93, and he was 82."
+  ],
+  "sources": [
+   {
+    "label": "Colonial Commerce, vol. 26 no. 10, 1917, p. 9",
+    "link": "https://collections.mun.ca/digital/collection/cns_period/id/2536"
+   },
+   {
+    "label": "Colonist, 9 February 1892",
+    "link": "https://collections.mun.ca/digital/collection/colonist/id/8802"
+   },
+   {
+    "label": "Mannion's card, the Dobbins of St. Mary's",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059650.jpg"
+   },
+   {
+    "label": "St. Mary's marriages",
+    "link": "https://ngb.chebucto.org/Parish/psm/st-marys-rc-mar-1844-1933-psm.shtml"
+   },
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Might and Co.'s directory of St. John's, 1890, p. 113",
+    "link": "https://collections.mun.ca/digital/collection/cns_tools/id/196622"
+   },
+   {
+    "label": "Sarah Quirk's death, 1911",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:FW81-4T5"
+   },
+   {
+    "label": "Deaths in St. John's, 1900",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-3-1900-1900-302-312-sjc.shtml"
+   }
+  ]
+ },
+ {
+  "id": "eburke",
+  "name": "Eliza Burke",
+  "dates": "of St. Mary's",
+  "parent_label": "Likely",
+  "why": "The same evidence as for David.",
+  "facts": [
+   "The marriage register has her as Liza.",
+   "At Little Bay she took in boarders, going by the Western Star in 1955. Two of her youngest died there of typhoid."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Dobbins of St. Mary's",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059650.jpg"
+   },
+   {
+    "label": "St. Mary's marriages",
+    "link": "https://ngb.chebucto.org/Parish/psm/st-marys-rc-mar-1844-1933-psm.shtml"
+   },
+   {
+    "label": "Western Star, 10 December 1955, p. 2",
+    "link": "https://collections.mun.ca/digital/collection/westernstar/id/41006"
+   }
+  ]
+ },
+ {
+  "id": "pdobbin",
+  "name": "Patrick Dobbin",
+  "dates": "married 1807",
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [
+   "He and Mary Rodgers were a real couple. They married in St. John's on 20 December 1807. He was from Kilkenny, and a christening in 1809 calls him a soldier. Nothing puts them at St. Mary's.",
+   "John Mannion had a different guess: Richard Dobbin, who was the constable at St. Mary's in 1819. David did call a son Richard."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1799 to 1811",
+    "link": "https://ngb.chebucto.org/Parish/stj/basilica-mar-1799-1811-sjcity.shtml"
+   },
+   {
+    "label": "Basilica christenings, 1800 to 1811",
+    "link": "https://ngb.chebucto.org/Parish/stj/basilica-bap-1800-1811-sjcity.shtml"
+   },
+   {
+    "label": "Mannion's card, the Dobbins of St. Mary's",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059650.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mrodgers",
+  "name": "Mary Rodgers",
+  "dates": "married 1807",
+  "parent_label": "Online tree only",
+  "why": "No record says it yet.",
+  "facts": [
+   "From Rosbercon in County Kilkenny."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1799 to 1811",
+    "link": "https://ngb.chebucto.org/Parish/stj/basilica-mar-1799-1811-sjcity.shtml"
+   }
+  ]
+ },
+ {
+  "id": "jtrav",
+  "name": "John Traverse",
+  "dates": "c1850 to 1926",
+  "parent_label": "Likely",
+  "why": "He was a witness at Alice's wedding, the two houses are side by side in the 1921 census, and Alice called a daughter Clara. Every online tree agrees.",
+  "facts": [
+   "Died at Coachman's Cove on 26 April 1926, aged 76.",
+   "Born at Kingston, Conception Bay. It used to be called Upper Small Point, and Mike's grandfather Robert Traverse came from there too."
+  ],
+  "sources": [
+   {
+    "label": "Marriages 1909 to 1912",
+    "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-6-mar-1909-1912-stb.shtml"
+   },
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Death register 1926",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-9-1923-1926-stb.shtml"
+   },
+   {
+    "label": "Kingston, Discover the Heritage of the Baccalieu Trail",
+    "link": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/baccalieutrail/kingston.htm"
+   }
+  ]
+ },
+ {
+  "id": "clara",
+  "name": "Clara Downey",
+  "dates": "1856 to 1943",
+  "parent_label": "Likely",
+  "why": "The same evidence as for John Traverse.",
+  "facts": [
+   "Christened 30 July 1856, \"Clara of John Downey and Sera Mullowney\".",
+   "Died on Christmas Eve 1943. The register has her at 88."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Census 1921, Coachman's Cove",
+    "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
+   },
+   {
+    "label": "Death register 1943",
+    "link": "https://ngb.chebucto.org/Vstats/death-reg-112863-1113902-white-bay-1941-1943.shtml"
+   }
+  ]
+ },
+ {
+  "id": "john",
+  "name": "John Downey",
+  "dates": "c1811 to 1877",
+  "parent_label": "Proved",
+  "why": "Clara's christening names him as her father.",
+  "facts": [
+   "Married Sarah Mullowney of Tickle Cove on 5 November 1833.",
+   "John Mannion's card for Coachman's Cove has him and Michael as the first settlers, in 1848.",
+   "He was born in Newfoundland, going by the 1874 census. There was one Irish-born person in the cove that year, and it was Andrew Dunn.",
+   "Died 24 February 1877, aged 66. Sarah put up his headstone. It's cracked right across now, with clover growing up through it."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "Mannion's card, John and Sarah's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052731.jpg"
+   },
+   {
+    "label": "Mannion's card, Coachman's Cove",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100059084.jpg"
+   },
+   {
+    "label": "Census 1874",
+    "link": "https://collections.mun.ca/digital/collection/cns_tools/id/181833"
+   },
+   {
+    "label": "Headstone photo",
+    "link": "https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20John%20%281877%29%20COC01-0850.htm"
+   }
+  ]
+ },
+ {
+  "id": "sarah",
+  "name": "Sarah Mullowney",
+  "dates": "born 1816",
+  "parent_label": "Proved",
+  "why": "Clara's christening names her as the mother.",
+  "facts": [
+   "Christened at King's Cove on 22 September 1816, the same day her parents were married there.",
+   "Bridget Long, who married John's brother Michael, was christened there three days before her."
+  ],
+  "sources": [
+   {
+    "label": "French Shore christenings",
+    "link": "https://ngb.chebucto.org/Parish/fogo/tilting-rc-bap-1842-1875-fogo.shtml"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   },
+   {
+    "label": "Mannion's card, the Mullowneys",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052797.jpg"
+   },
+   {
+    "label": "Mannion's card, the Long family",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052791.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mlong",
+  "name": "Michael Long",
+  "dates": "married by 1812",
+  "parent_label": "Proved",
+  "why": "Bridget is on John Mannion's card of their children's christenings at King's Cove, and his card for her wedding calls her their daughter.",
+  "facts": [
+   "He and Eleanor lived at Tickle Cove and had seven children christened: Thomas in 1812, Elizabeth, Bridget, Mary, Eleanor, Ann, and Honora in 1828.",
+   "In September 1815 he was godfather to William Gale and Honor Downey's daughter. That was 18 years before his own daughter married a Downey.",
+   "A Pat McCormick was godfather to his daughter Mary in 1818."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Long family",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052791.jpg"
+   },
+   {
+    "label": "Mannion's card, Michael and Bridget's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Mannion's card, Thomas Long's christening",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052287.jpg"
+   },
+   {
+    "label": "King's Cove baptisms",
+    "link": "https://ngb.chebucto.org/Parish/bon/kingscv-bap-bb.shtml"
+   }
+  ]
+ },
+ {
+  "id": "egale",
+  "name": "Eleanor Gale",
+  "dates": "of Tickle Cove",
+  "parent_label": "Proved",
+  "why": "The same cards as for Michael Long.",
+  "facts": [
+   "The Gales were mostly Church of England. William Gale, who'd be her brother or close to it, married Honor Downey in 1809 and was a witness at Bridget's wedding."
+  ],
+  "sources": [
+   {
+    "label": "Mannion's card, the Long family",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052791.jpg"
+   },
+   {
+    "label": "Mannion's card, Michael and Bridget's wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Mannion's card, the Gales",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052737.jpg"
+   },
+   {
+    "label": "Mannion's card, more Gales",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100053023.jpg"
+   },
+   {
+    "label": "Bonavista marriages 1786 to 1812",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-mar-1786-1812-p-1-24-bon.shtml"
+   }
+  ]
+ },
+ {
+  "id": "mkelly",
+  "name": "Margaret Kelly",
+  "dates": "married 1789",
+  "parent_label": "Likely",
+  "why": "The same evidence as for Thomas.",
+  "facts": [
+   "The register has her as \"Marget Killy\". Mannion's card says Elizabeth Kelley.",
+   "In August 1803 a Margaret Downey was a witness when Bridget Kelly got married at Bonavista, beside a John Kelly. That looks like Margaret standing up for her own sister."
+  ],
+  "sources": [
+   {
+    "label": "Bonavista marriages 1786 to 1812",
+    "link": "https://ngb.chebucto.org/Vstats/pre-1891-bonavista-ce-mar-1786-1812-p-1-24-bon.shtml"
+   },
+   {
+    "label": "Mannion's card, the 1789 wedding",
+    "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052729.jpg"
+   },
+   {
+    "label": "Marriages 1799 to 1811",
+    "link": "https://ngb.chebucto.org/Parish/stj/basilica-mar-1799-1811-sjcity.shtml"
+   }
+  ]
+ },
+ {
+  "id": "jack",
+  "name": "Jack Downey",
+  "dates": "1940 to 2023",
+  "parent_label": null,
+  "why": null,
+  "facts": [
+   "Patrick John Downey, born at Baie Verte on 4 August 1940, died 19 January 2023.",
+   "The tenth of thirteen. He's in the 1945 census, aged four."
+  ],
+  "sources": [
+   {
+    "label": "Census 1945, Baie Verte",
+    "link": "https://ngb.chebucto.org/Census/C1945/45-baie-verte-wb.shtml"
+   }
+  ]
+ }
+]
