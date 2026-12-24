@@ -2,6 +2,7 @@
 
 - [Dobbin the Diver](#dobbin-the-diver)
 - ["Was she murdered?"](#was-she-murdered)
+- ["Daughter, Mrs. Francis Downey"](#daughter-mrs-francis-downey)
 - [Turned back twice](#turned-back-twice)
 - [Which one is John Ambrose?](#which-one-is-john-ambrose)
 - [The man nobody could place](#the-man-nobody-could-place)
@@ -11,6 +12,7 @@
 - [The singers of Fleur de Lys](#the-singers-of-fleur-de-lys)
 - [The godfather from California](#the-godfather-from-california)
 - [Three brothers in the Narrows](#three-brothers-in-the-narrows)
+- [Lost at the ice](#lost-at-the-ice)
 - [The man who wrote "Tickle Cove Pond"](#the-man-who-wrote-tickle-cove-pond)
 
 ## Dobbin the Diver
@@ -53,13 +55,41 @@ The same page has the loss of the *Freedom*, "owned by McCormack, of Coachman's 
 
 The family's answer, in the *Harbor Grace Standard*, 10 October 1902. The last line has the brooch at Coachman's Cove. [Memorial University Digital Archives](https://collections.mun.ca/digital/collection/hgstandard/id/11972)
 
+## "Daughter, Mrs. Francis Downey"
+
+*November 1911*
+
+Up to the afternoon of Christmas Eve 2026, this site couldn't say for sure who Cecilia McCormack's parents were. Her christening hasn't turned up. The record of her wedding in 1895 doesn't name them. John Francis McCormack's was the only McCormack house in Coachman's Cove the year before she married, and that was about the size of it.
+
+He died in January 1909. In November 1911 his widow Ann took the *Stephano* to Halifax. She was 64. Two of her sons were with her, Andrew and Elias, and two grandsons, and they were all going to her son James in East Boston. The Americans kept inspectors at Halifax, and the inspectors had a very long form.
+
+They put her down as a widow who could read and write, 5 foot 2 and fair, with grey hair and blue eyes. They asked if she was a polygamist, and she wasn't. They asked if she was an anarchist, and she wasn't one of those either. And they wanted the name of her nearest relative back home. She said "Daughter - Mrs. Francis Downey". Andrew and Elias gave the same woman as their sister, and the two little boys gave her as their aunt.
+
+That's Cecilia. It's the only record found so far that says outright whose daughter she was. She had five months left. She died of tuberculosis on 18 April 1912.
+
+There was a family Bible too, with the children's births written in it. In July 1946 the priest at Grand Falls copied her brother Patrick's birth out of it. If you know who has that Bible now, tell John.
+
+Where it comes from: [the first page](https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K) and [the second](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V); [Patrick's birth paper, 1946](https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593) (Ancestry, needs an account); [Cecilia's headstone](https://www.stonepics.com/cds/NF008/COC01%20-%20Coachmans%20Cove%201%20-%20city%2C%20old/htmljunk/DOWNEY%2C%20Cecilia%20%281912%29%20COC01-1786.htm).
+
+![Handwritten form. Under nearest relative it says Daughter, Mrs. Francis Downey](../site/pics/ann1911c.jpg)
+
+What Ann told them. The two lines under it say "sister", and the two after that say "aunt". [FamilySearch (free account)](https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K)
+
+![Handwritten list of five McCormicks: Ann, Andrew, Elias, Bertrand and Louis](../site/pics/ann1911.jpg)
+
+The five of them. The clerk spelled it McCormick, and that's how it stayed in Boston. United States National Archives
+
+![The second page of the form, with columns for polygamist and anarchist](../site/pics/ann1911b.jpg)
+
+The second page. Columns 20 and 21 are "Whether a Polygamist" and "Whether an Anarchist".
+
 ## Turned back twice
 
 *September 1915*
 
 Cecilia Downey died of tuberculosis in April 1912. Three years later her husband Francis packed up five of the children, Mary, Vincent, Kathleen, Flora and Margaret Frances, and sailed from St. John's for his brother-in-law's house in East Boston. Mary was grown up. Margaret Frances was four.
 
-The Americans had inspectors waiting at Halifax. They wrote down that he was 5 foot 4, with brown hair and blue eyes, that he was a labourer, and that there was \$57 between the six of them. Then they stamped every name on the list "Debarred". Beside that they wrote "L.P.C.", which was short for "likely to become a public charge".
+The Americans had inspectors waiting at Halifax. They wrote down that he was 5 foot 4, with brown hair and blue eyes, that he was a labourer, and that there was \$57 between the six of them. Then they stamped every name on the list "Debarred". Beside that they wrote "L.P.C.", which was short for "likely to become a public charge". [Cecilia's mother](#daughter-mrs-francis-downey) had gone the same way four years before, on the same ship, and there's no stamp beside her name.
 
 He didn't go home. He took the five of them down to Yarmouth, at the far end of Nova Scotia, bought tickets for Boston and tried again three days later. They got the same two stamps.
 
@@ -201,6 +231,22 @@ Where it comes from: [the newspaper report](https://nlgenweb.dreamhosters.com/as
 
 [Picture on the site](https://ancestry.johndowney.net/pics/g-ryans.jpg): The stone at King's Cove. [Stonepics](https://www.stonepics.com/cds/NF040/KIC02%20-%20Kings%20Cove%202%20-%20Catholic%2C%20new/htmljunk/RYAN%2C%20Patrick%20%281856%29%20KIC02-7351.htm)
 
+## Lost at the ice
+
+*March 1838*
+
+When Michael Downey married Bridget Long in January 1834, one of the witnesses was William Gale of Tickle Cove. William's wife was Honora Downey, and she was probably Michael's sister.
+
+Four years later, on or about 28 March 1838, William Gale was lost at sea on a sealing voyage out of King's Cove. His son-in-law, Patrick Murphy, was lost along with him. So his daughter Ann lost her father and her husband together.
+
+She'd had three brothers and four sisters when it happened. Two of the brothers died in the next three years. In July 1841 she was keeping two of the sisters, who were 19 and 13, and the last brother, who was 11. Her father had left a house, three gardens and a fishing room, worth about £80, and a £20 bill at MacBraire's, the merchants at King's Cove. She asked the Supreme Court to put her in charge of it, before it went to ruin.
+
+She signed with an X. So did the two men who stood behind her, Joseph Downey and Isaac Legg of Bonavista.
+
+Forty-four newspapers from that spring have been searched, and there isn't a word about it in any of them. Her petition is how we know.
+
+Where it comes from: [Ann Murphy's petition](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-LS7X-9) and [bond](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-LSW1-1), FamilySearch (free account); [John Mannion's card for the 1834 wedding](https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg).
+
 ## The man who wrote "Tickle Cove Pond"
 
 *1846 to the 1920s*
@@ -209,6 +255,6 @@ Mark Walker wrote one of the best-known songs in Newfoundland, about a horse tha
 
 Up to 1857 there were only two families in Coachman's Cove, Michael's and John's. So Mary would be a daughter of one of them, and the songwriter a brother-in-law on Jack's side or on Jenita's. Nothing found so far says which.
 
-They ended up in Massachusetts. In the 1920 census he's 73 and they're living with their son William in Everett, outside Boston.
+In 1896 he was on the road board at Sweet Bay. They ended up in Massachusetts. In the 1920 census he's 73 and they're living with their son William in Everett, outside Boston.
 
-Where it comes from: [Families of King's Cove](https://ngb.chebucto.org/Parish/bon/bon-kings-cv-rc-bap-mar-partial.shtml); [the 1920 census](https://www.familysearch.org/ark:/61903/1:1:MXBR-2ST).
+Where it comes from: [Families of King's Cove](https://ngb.chebucto.org/Parish/bon/bon-kings-cv-rc-bap-mar-partial.shtml); [Royal Gazette, 1896](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-N355-P); [the 1920 census](https://www.familysearch.org/ark:/61903/1:1:MXBR-2ST).

@@ -17,6 +17,9 @@ December 2026. What was searched, what turned up, and what came back empty. Dead
 11. **St. Patrick's parish in St. John's,** christenings from 1880 to 1891, for the years the McCormacks lived in town.
 12. **FamilySearch.** The search on its front page works without an account. It shows the first four records for any mix of names, dates and places, out of everything they've indexed, and a few people from their shared tree. Every branch was run through it, and the family's names were looked for in Massachusetts and Nova Scotia as well. That's where Francis's 1915 trip, the McCormacks in Boston and Mark Walker turned up. Its pictures need a free account.
 13. **Library and Archives Canada.** Its passenger lists for Halifax up to 1918 have pictures and need no account. FamilySearch's index gave the film number for Francis's list, T-4755, and the page itself was here. The ship's name and a surname are enough to search on.
+14. **FamilySearch again, signed in.** The pictures of the old registers were gone through for Little Bay, White Bay, St. Barbe, Fogo, Twillingate, Harbour Grace, Carbonear and Bay de Verde. They have Harbour Grace's Catholic register only from 1866 to 1889 and Carbonear's only from 1870 to 1891.
+15. **FamilySearch's [full-text search](https://www.familysearch.org/en/search/full-text).** This is the one to know about. A computer has read the handwriting on millions of pages that nobody ever typed up, and it can be searched for any word. For Newfoundland it covers the will books, the estate files of the Supreme Court, land grants and a lot of the Royal Gazette. For the States it has the border lists and the citizenship papers. It needs the free account. It gets names wrong a good bit, so look at the picture before believing it.
+16. **Ancestry's own records.** They need a paid account or a free trial. The border lists, the full indexes to the 1935 and 1945 Newfoundland censuses, the 1931 census of Canada, crew lists from 1864 to 1942, the 1910 American census, and the birth papers people had sworn out in the 1940s.
 
 ## What broke it open, in order
 
@@ -62,6 +65,10 @@ December 2026. What was searched, what turned up, and what came back empty. Dead
 | That David Dobbin was Dobbin the Diver | Searching the Memorial University papers for Dobbin and diver. The first thing up was a seven-page magazine article from 1917 with his picture in it. |
 | That Richard Dobbin of Coachman's Cove was the diver's son | Addresses. Richard and Mary Ann Downey's babies were christened in St. John's from Barnes Road in 1889 and 1890 and Colonial Street in 1891. The 1890 directory has the diver on Barnes Road, and a reporter found him on Colonial Street in February 1892. |
 | That Sarah Dobbin of the French Shore was the diver's daughter | A letter in the Western Star in 1956 said his daughter Sarah married a Quirk. FamilySearch had her death in Idaho, with David Dobbin as her father. The 1910 census has the Quirk marriage as her second, which leaves room for Robert Barker, the husband in the priest's register in 1875. |
+| Cecilia's parents, for certain | FamilySearch's full-text search, for Downey and Coachman's Cove on the same page. In November 1911 the Americans asked Ann McCormick for her nearest relative back home, and she said her daughter, Mrs. Francis Downey. |
+| The McCormack family Bible | The picture of Patrick McCormack's birth paper, on Ancestry. The free index only has the names and the date. The priest who swore to it in 1946 wrote down where he'd copied it from. |
+| When John J. Walsh died | The petition in his estate file. The typed-up copy of his will has the date he signed it and not the date he died. |
+| What happened to William Gale | The same search, for Gale and Tickle Cove. His daughter's petition is in a box of estate files for 1843 and 1844. |
 | The woman on Belle Isle | Searching the papers for McCormack and Coachman's Cove, one year at a time |
 
 ## Searched and found nothing
@@ -94,6 +101,11 @@ December 2026. What was searched, what turned up, and what came back empty. Dead
 - **Francis Downey and the children in the American census of January 1920,** and Francis in Boston after 1921. None of them turned up. Ancestry's border lists, ships' lists to 1935 and American censuses had nothing for him after 1915 either.
 - **Any more of the family on the Halifax lists.** The *Stephano*, *Florizel*, *Rosalind* and *Silvia* were tried with Downey and McCormack, and the *Stephano* with Philpott, Antle, Travers and Walker as well. Nobody else could be tied to the family.
 - **A Francis Downey born at Coachman's Cove on 13 March 1860,** who became an American in Massachusetts on 15 September 1917 with a wife Margaret. Thirteen years too old to be ours. His wife was probably Margaret Woodfine. It isn't clear whose son he was.
+- **Francis Downey in the 1931 census of Canada,** the crew lists from 1864 to 1942, and the index to Newfoundland estates from 1830 to 1996. The only Francis Downey with an estate is Francis J. of Corner Brook, 1953.
+- **A Travers at Northern Bay before 1862.** All 1,299 christenings in the Catholic register from 1838 to 1861 were read from the pictures. There isn't one, so the family probably wasn't Catholic yet.
+- **Keels in the oldest court papers.** The estate bonds for 1822 to 1825 and the wills for 1805 to 1809 on FamilySearch are from Harbour Grace, and nobody from Keels is in them.
+- **The ship William Gale was lost from.** Forty-four St. John's and Conception Bay newspapers from April to June 1838 were searched. Nothing in them about a boat lost out of King's Cove.
+- **The Evening Telegram from 1879 to 1899** is on Memorial University's site as pictures only, with no text behind them, so it can't be searched.
 - **Elizabeth Moore's parents.** An Elizabeth Moores was born at Twillingate on 1 March 1847 to Isaac and Susanna, which looks right for Joseph Smith's wife and isn't. A note in the death register says she married a Minty in 1867.
 
 
@@ -112,6 +124,8 @@ December 2026. What was searched, what turned up, and what came back empty. Dead
 - Mary Frances Downey's birth was put in January 1896, to come after her parents' wedding. The order of the page in the register makes it 1895. A Traverse baby on the same page was a year out too.
 - David Walsh's wedding had been read more than once before anybody noticed who the second witness was.
 - For most of a day this had Francis getting to East Boston in 1915 and coming home later. That was read into an index. The pictures of the lists show he was turned back at Halifax and again at Yarmouth.
+- Patrick McCormack's birthday was down as his christening. The paper has both: born on 20 December 1877, christened on 18 March 1878.
+- One of the border cards was read by the computer as a 41-year-old Edward John McCormack in 1912. The picture has Edward, 11, with his father John, 41, in June 1915.
 - The "Frank" christened in September 1875 was put down as a repeat, or a brother also called Francis. He's more likely Mark.
 
 ## Checks
@@ -123,4 +137,5 @@ December 2026. What was searched, what turned up, and what came back empty. Dead
 
 ## Not done yet
 
-FamilySearch has pictures of a lot of the old Newfoundland registers that nobody has typed up. They're being gone through now for King's Cove, Bonavista and Harbour Grace. Those are the best chance of proving Thomas and Margaret Downey, the McCormacks and Robert Antle.
+- **FamilySearch's full-text search.** Philpott, McCormack, Ryan, Mullowney, Antle, Summers, Gear, Travers, Shea, Smith and King still have to be run through it for the right places.
+- **The Rooms, in person.** Three registers there would settle the biggest gaps: the Catholic baptisms for Harbour Grace, 1806 to 1845 (boxes 1, 3 and 6, reel 12), for the younger Robert Antle; the ones for King's Cove, 1815 to 1888 (box 1, reel 14), for the McCormacks and Philpotts; and St. Mary's, 1843 on, for Mary Dobbin.

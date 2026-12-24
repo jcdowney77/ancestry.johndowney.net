@@ -169,6 +169,7 @@ Some of the old clippings are on the [Pictures](https://ancestry.johndowney.net/
 - [Daily News, 4 January 1939](https://collections.mun.ca/digital/collection/dailynews/id/126550): P. K. Devine tells it again, over several days
 - [Royal Gazette, 10 May 1831, supplement](https://collections.mun.ca/digital/collection/royalgazette/id/2177): Robert Antle, two acres at Carbonear
 - [Daily News, 29 May 1895, p. 4](https://collections.mun.ca/digital/collection/dailynews/id/278202): John McCormack's is the only cod trap in the water
+- [Times and General Commercial Gazette, 21 October 1885, p. 2](https://collections.mun.ca/digital/collection/timesgeneral/id/24431): John Philpot of Plate Cove, dead on the 6th in his 81st year
 - [Evening Telegram, 16 September 1902](https://collections.mun.ca/digital/collection/telegram19/id/56901): "Was She Murdered?", and the schooner Freedom lost at Belle Isle
 - [Harbor Grace Standard, 19 September 1902](https://collections.mun.ca/digital/collection/hgstandard/id/12202): James McCormack of Coachman's Cove finds a woman's body on Belle Isle
 - [Harbor Grace Standard, 10 October 1902](https://collections.mun.ca/digital/collection/hgstandard/id/11972): her family says it wasn't Mrs. Bates
@@ -292,6 +293,35 @@ Some of the old clippings are on the [Pictures](https://ancestry.johndowney.net/
 - [1920 census](https://www.familysearch.org/ark:/61903/1:1:MXBR-2ST): Mark Walker, 73, in Everett, Massachusetts. United States Census, 1920
 - [Mary in the 1920 census](https://www.familysearch.org/ark:/61903/1:1:MXBR-2SY): Mary Walker, 76, in the same house. United States Census, 1920
 
+### Pages of handwriting on FamilySearch
+
+These are pictures of the pages themselves, found with FamilySearch's [full-text search](https://www.familysearch.org/en/search/full-text). A computer has read the handwriting, so it can be searched for any word. They need the free account. The ones marked "read by eye" were checked against the picture. The others go by the computer's reading, so look before quoting one.
+
+#### The McCormacks
+
+- [Border list, Halifax, November 1911](https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K): Ann McCormick, 64, a widow from Coachman's Cove, with Andrew, 23, Elias, 21, Bertrand, 9, and Louis, 6. Nearest relative: "Daughter - Mrs. Francis Downey". Read by eye
+- [The second half of the page](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V): going to her son James at 315 Chelsea Street, East Boston; 5 feet 2, fair, grey hair, blue eyes, born in Bonavista Bay; landed at Halifax off the Stephano on 13 November 1911 and examined on the 15th. Read by eye
+- [Border card, June 1915](https://www.familysearch.org/ark:/61903/3:1:3QS7-89DQ-G314): Edward McCormack, 11, of Coachman's Cove, with his father John, 41, at Vanceboro, Maine, on 23 June 1915. They'd landed at North Sydney the day before off the Bruce. His mother Ann was at Coachman's Cove. Read by eye
+- [Andrew's citizenship papers, 1913](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMJ-R32D-H): Andrew McCormack, 25, iron worker, 217 Saratoga Street, East Boston, born at Coachman's Cove on 20 September 1888
+- [Francis's own border card, 1915](https://www.familysearch.org/ark:/61903/3:1:3QS7-99D3-59D6-3): Francis M. Downey, 42, Halifax, 11 September 1915, "Debarred". Read by eye
+
+#### Court papers
+
+- [Petition of John Walsh of Keels, October 1862](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRN-737N-M): his late uncle John Walsh of Fleur de Lys "departed this life on or about the thirtieth day of May" 1862. Read by eye
+- [John Walsh's will, the last page](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRN-7371-C): the original, with his mark on it. The first page is the picture before this one
+- [Index to the estates, 1850 to 1870](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-TRBT): John Walsh, Fleur de Lys, 1862, no. 485
+- [Petition of Ann Murphy, July 1841](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-LS7X-9): her father William Gale of Tickle Cove and her husband Patrick Murphy, lost on a sealing voyage about 28 March 1838. Read by eye
+- [Ann Murphy's bond, 17 July 1841](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-LSW1-1): Joseph Downey and Isaac Legg of Bonavista stand surety for her
+- [Johanna Downey's bond, 15 May 1841](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLV-FSGY): the wife of Thomas Downey of Tickle Cove, winding up the estate of Thomas Kelly of Tickle Cove. Read by eye
+- [Joanna Walsh's bond, 15 October 1831](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-K7DH-9): "late wife of the late John Turner", with Robert Walsh and Abraham Turner of Keels, planters, standing surety for £30. Read by eye
+- [Joanna Walsh's oath, 15 October 1831](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-K7JH-Q): sworn at Bonavista. John Turner of Keels, "my late Husband", died without a will and left less than £15. She signed with an X. Read by eye
+
+#### Out of the Royal Gazette
+
+- [Royal Gazette, November 1876](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-29S2-4): Andrew Mullowney of Tickle Cove and John Mullowney of Indian Arm put on the Catholic school board for Bonavista South
+- [Royal Gazette, autumn 1896](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-N355-P): Mark Walker and Thomas Mullowney on the road board for Sweet Bay
+- [Royal Gazette, May 1898](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRX-JQS1-Z): James McCormack, Robert Barker, Andrew Matthews, John F. Downey and Francis Lane on the road board for Coachman's Cove
+
 - [FamilySearch's shared tree for John Francis McCormack](https://ancestors.familysearch.org/en/PCQR-8WX): eleven children, Cecilia among them. No sources on it.
 
 ## The American border lists of 1915, in pictures
@@ -301,6 +331,10 @@ The lists are U.S. National Archives microfilm, series M1464. The pictures are o
 - [Halifax, 11 September 1915](https://www.ancestry.ca/imageviewer/collections/1075/images/m1464_289-0708?pId=1590662), roll 289, pictures 708 and 709, lines 6 to 11. Francis and the five children, off the *Stephano*. All six stamped "Debarred" and "L.P.C." Annie McCormack and her two are on lines 3 to 5.
 - [Yarmouth, 14 September 1915](https://www.ancestry.ca/imageviewer/collections/1075/images/m1464_291-0650?pId=1598024), roll 291, pictures 650 and 651. The same six, stamped the same way.
 - [Newfoundland, Canada, Births, Marriages, and Deaths, 1850-1949](https://www.ancestry.ca/search/collections/61508/), Ancestry's index to the registers. Read for every Downey who died from 1921 to 1949.
+- [Patrick McCormack's birth paper, sworn on 29 July 1946](https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593), Ancestry. Born 20 December 1877 at Summerville, christened 18 March 1878, "copied from family Bible". Read by eye.
+- [1935 census of Newfoundland](https://www.ancestry.ca/search/collections/61493/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
+- [1945 census of Newfoundland](https://www.ancestry.ca/search/collections/61492/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
+- [1931 census of Canada](https://www.ancestry.ca/search/collections/62640/), Ancestry: the full index. Searched for Francis Downey. He isn't in it.
 
 ## Library and Archives Canada
 

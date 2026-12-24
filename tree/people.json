@@ -137,7 +137,7 @@
    "The border lists say what he looked like: about 5 foot 4, 160 pounds, brown hair and blue eyes.",
    "By 1921 he was at Coachman's Cove, a widower, next door to John Ambrose.",
    "He had a cod trap. On a Monday at the end of May 1905 he took 12 quintals out of it, when his wife's brothers only got five out of theirs.",
-   "When and where he died isn't known. He isn't in the Newfoundland death records up to 1968, or in the 1935 or 1945 census."
+   "When and where he died isn't known. He isn't in the Newfoundland death records up to 1968, in the 1935 or 1945 census, or in Canada's census for 1931."
   ],
   "sources": [
    {
@@ -165,6 +165,10 @@
     "link": "https://www.familysearch.org/ark:/61903/1:1:X21Y-DXQ"
    },
    {
+    "label": "Francis's own border card, 1915 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99D3-59D6-3"
+   },
+   {
     "label": "Census 1921, Coachman's Cove",
     "link": "https://ngb.chebucto.org/Census/C1921/21-coachmans-cv-stb.shtml"
    },
@@ -185,15 +189,20 @@
   "parent_label": "Proved",
   "why": "She married Francis in 1895, and John Ambrose was born about three years later.",
   "facts": [
+   "In November 1911 her mother went to Boston. The Americans asked for the name of her nearest relative back home, and she said \"Daughter - Mrs. Francis Downey\". That's what proves who her parents were.",
    "The death register says she was born in Bonavista Bay.",
    "Five of her brothers and sisters went to Boston.",
-   "Died of tuberculosis on 18 April 1912. The register has her at 37 and the headstone at 38.",
+   "Died of tuberculosis on 18 April 1912, five months after her mother left. The register has her at 37 and the headstone at 38.",
    "Her headstone is beside John Francis McCormack's."
   ],
   "sources": [
    {
     "label": "Marriages 1892 to 1897",
     "link": "https://ngb.chebucto.org/Vstats/post-1891-vol-2-mar-1892-1897-stb.shtml"
+   },
+   {
+    "label": "Border list, Halifax, November 1911 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K"
    },
    {
     "label": "Deaths 1911 to 1914",
@@ -422,16 +431,25 @@
   "id": "jfm",
   "name": "John Francis McCormack",
   "dates": "c1847 to 1909",
-  "parent_label": "Likely",
-  "why": "No record says outright that Cecilia was his daughter. But his was the only McCormack house in Coachman's Cove the year before she married, their headstones are side by side, and she was a witness when the younger John McCormack got married.",
+  "parent_label": "Proved",
+  "why": "His widow gave Cecilia as her daughter on an American border list in November 1911, and their sons Andrew and Elias gave her as their sister. Elias's papers in Boston name his parents as John F. McCormack and Ann Philpott.",
   "facts": [
    "Born at Keels. A planter at Coachman's Cove in 1894.",
    "At the end of May 1895 his was the only cod trap in the water on the whole French Shore.",
    "In August 1902 the McCormacks found a woman's body on Belle Isle, and nobody ever worked out who she was. Two weeks later they lost their schooner there, the Freedom, nearly full of fish.",
    "Died 6 January 1909, aged 62. The paper had him as \"one of the most respected residents of Coachman's Cove\".",
-   "When his son Elias got married in Boston in 1915, he gave his parents as John F. McCormack and Anna Philpot."
+   "His headstone is beside Cecilia's.",
+   "There was a family Bible with the children's births written in it. In 1946 it was in Grand Falls, with his son Patrick's people."
   ],
   "sources": [
+   {
+    "label": "Border list, Halifax, November 1911 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K"
+   },
+   {
+    "label": "Elias's wedding, 1915",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:Q28J-D174"
+   },
    {
     "label": "Directory 1894",
     "link": "https://ngb.chebucto.org/Directories/M1894/94-coachcv_stb.shtml"
@@ -465,25 +483,39 @@
     "link": "https://collections.mun.ca/digital/collection/freepress/id/2539"
    },
    {
-    "label": "Elias's wedding, 1915",
-    "link": "https://www.familysearch.org/ark:/61903/1:1:Q28J-D174"
+    "label": "Patrick's birth paper, 1946 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593"
    }
   ]
  },
  {
   "id": "anne",
   "name": "Anne Philpott",
-  "dates": "born 1848",
-  "parent_label": "Likely",
-  "why": "Six records from 1877 to 1920 name her and John McCormack as somebody's parents. Cecilia's own christening hasn't turned up, but she was born in the middle of that family.",
+  "dates": "born about 1847",
+  "parent_label": "Proved",
+  "why": "In November 1911 the Americans asked for her nearest relative back home, and she said \"Daughter - Mrs. Francis Downey\".",
   "facts": [
+   "She was 64 then, and a widow, going to her son James in East Boston with Andrew, Elias and two of her grandsons.",
+   "The clerk wrote down what she looked like: 5 foot 2 and fair, with grey hair and blue eyes. She could read and write, and she was born in Bonavista Bay.",
    "In January 1885 they were in St. John's, where St. Patrick's christened their daughter Monica. Their son Patrick's obituary says the family lived there when he was small.",
-   "Born 6 May 1848, according to the online trees. They don't agree on when she died."
+   "The online trees have her born on 6 May 1848. They don't agree on when she died."
   ],
   "sources": [
    {
+    "label": "Border list, Halifax, November 1911 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-H9J5-K"
+   },
+   {
+    "label": "The second half of the page (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DS-HH5V"
+   },
+   {
     "label": "Patrick's christening, 1877",
     "link": "https://www.familysearch.org/ark:/61903/1:1:QVJP-8TWG"
+   },
+   {
+    "label": "Patrick's birth paper, 1946 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593"
    },
    {
     "label": "St. Patrick's baptisms, 1885",
@@ -636,7 +668,7 @@
   "why": "John Mannion's card for the Turner women has Rebecca as John and Johanna's daughter, born 1821.",
   "facts": [
    "The Turners were Church of England. John turned Catholic, and he and Johanna were married over again at King's Cove in 1815.",
-   "In October 1831 Johanna went to court to settle his estate. It came to £15."
+   "In October 1831 Johanna went to court to settle his estate, with Abraham Turner of Keels as one of the two men who stood surety. It came to less than £15."
   ],
   "sources": [
    {
@@ -652,6 +684,14 @@
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051843.jpg"
    },
    {
+    "label": "Joanna Walsh's bond, 15 October 1831 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-K7DH-9"
+   },
+   {
+    "label": "Joanna Walsh's oath, 15 October 1831 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-K7JH-Q"
+   },
+   {
     "label": "Mannion's card, the 1831 court paper",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052051.jpg"
    }
@@ -664,7 +704,7 @@
   "parent_label": "Likely",
   "why": "The same evidence as for John Turner.",
   "facts": [
-   "She married again on 20 August 1826, to Robert Walsh of Keels. The court paper from 1831 has her as Joanna Walsh, John Turner's widow.",
+   "She married again on 20 August 1826, to Robert Walsh of Keels. The court papers from 1831 have her as Joanna Walsh, John Turner's widow, and she signed them with a mark.",
    "Her son John Walsh looks to be the nephew who was executor for John J. Walsh, on Jenita's side of the tree.",
    "Her brother Patrick married John Turner's sister Elizabeth. In 1864 her brother David left her £20.",
    "Online trees have her born in 1790. It was probably about 1785. She had a son christened as a grown man in 1821 and a baby in 1830. Her death date is from the trees too."
@@ -673,6 +713,10 @@
    {
     "label": "Mannion's card, the Turner women",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100051846.jpg"
+   },
+   {
+    "label": "Joanna Walsh's bond, 15 October 1831 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVF-K7DH-9"
    },
    {
     "label": "Mannion's card, the 1831 court paper",
@@ -822,7 +866,8 @@
   "facts": [
    "Married Elizabeth Mullowney on 26 October 1846.",
    "They had children christened at Indian Arm in 1864 and 1869.",
-   "The online trees have him dying in 1895. A John Philpott did die at King's Cove that January, but John Mannion thought that one was married to Joanna Heaney.",
+   "When Anne's son Patrick was christened in 1878, the godparents were a Thomas and Margaret Maloney. That's Mullowney, and Elizabeth had a brother Thomas.",
+   "The online trees have him dying in 1895, and a John Philpott did die at King's Cove that January. John Mannion had that one married to Joanna Heaney. But another John Philpot died at Plate Cove in October 1885, in his 81st year, and he fits her better.",
    "The Philpotts were English and were at Bonavista by 1786. The highest hill in Keels is Philpotts Hill."
   ],
   "sources": [
@@ -843,6 +888,10 @@
     "link": "https://ngb.chebucto.org/Parish/bon/bon-bap-019.shtml"
    },
    {
+    "label": "Patrick's birth paper, 1946 (Ancestry, needs an account)",
+    "link": "https://www.ancestry.ca/imageviewer/collections/61508/images/FS_004021478_00160?pId=120593"
+   },
+   {
     "label": "Indian Arm marriages",
     "link": "https://ngb.chebucto.org/Parish/bon/bon-marr-09.shtml"
    },
@@ -857,6 +906,10 @@
    {
     "label": "Bonavista deaths, 1895",
     "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-2-1894-1897-bon.shtml"
+   },
+   {
+    "label": "Times and General Commercial Gazette, 21 October 1885, p. 2",
+    "link": "https://collections.mun.ca/digital/collection/timesgeneral/id/24431"
    }
   ]
  },
@@ -1090,6 +1143,7 @@
    "He married Margaret Kelly at Bonavista on 14 January 1789. The register online has him as Dominey. John Mannion read the same line as Downey, and the same minister wrote Honor Downey as \"Domney\" when she married William Gale in 1809.",
    "In August 1803 he was a witness at a Bonavista wedding, beside a Mary Kelly.",
    "William Gale was a witness when Michael married in 1834.",
+   "There were Kellys at Tickle Cove as well. In 1841 it was another Thomas Downey's wife, Johanna, who looked after the estate of a Thomas Kelly there.",
    "Michael was born in Newfoundland in 1799, so there had to be a Downey couple here by then. John Mannion's card for the Tickle Cove Downeys calls it a Bonavista name.",
    "One thing cuts against it. John and Margaret were born about 1811, which is 22 years after the wedding.",
    "Some online trees make Michael's parents Daniel Downey and Catherine Murphy. No record of that couple has turned up.",
@@ -1115,6 +1169,10 @@
    {
     "label": "Mannion's card, Michael and Bridget's wedding",
     "link": "https://www.mannioncollection.ca/DetailView.aspx?lookupid=i5%5Ce100052733.jpg"
+   },
+   {
+    "label": "Johanna Downey's bond, 15 May 1841 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLV-FSGY"
    },
    {
     "label": "Mannion's card, Coachman's Cove",
@@ -1420,7 +1478,7 @@
   "why": "Online trees say she was Robert's first wife.",
   "facts": [
    "An Ellen Traverse who died 4 August 1883, aged 23, has a headstone at Coachman's Cove.",
-   "There was a Catholic Ward family at Goose Cove, where Elizabeth was born."
+   "There was a Catholic Ward family at Goose Cove, where Elizabeth was born. In 1872 the only Ward house in that bay was William's, with a wife and four children, so he may be her father."
   ],
   "sources": [
    {
@@ -1430,6 +1488,10 @@
    {
     "label": "Deaths 1892 to 1898",
     "link": "https://ngb.chebucto.org/Vstats/death-reg-bk-2-1892-1898-stb.shtml"
+   },
+   {
+    "label": "The navy's list for Hare Bay",
+    "link": "https://ngb.chebucto.org/Articles/har-newfoundland-journal-inhabitants-white-bay-to-bay-odf-islands-1873.shtml"
    },
    {
     "label": "Online trees",
@@ -1670,18 +1732,27 @@
  {
   "id": "jjwalsh",
   "name": "John J. Walsh",
-  "dates": "died 1862",
+  "dates": "died May 1862",
   "parent_label": "Likely",
   "why": "His will has a son John under 21 in 1861, which fits John Louis, and a daughter Martina. A John Louis Walsh and a Martina Walsh were sponsors together in 1865.",
   "facts": [
    "He's almost certainly the John Walsh of Keels who married a Downey of Bonavista on 28 October 1830. John Mannion couldn't place that John, but he thought he was a brother of Robert Walsh of Keels. The will has a brother Robert with a son at Keels.",
    "On the French Shore by 1853, and a planter at Fleur de Lys when he made his will. Trees say he was born at Keels in 1804.",
-   "His will is one of the best things in the whole tree. It's in the stories below."
+   "His nephew John Walsh of Keels brought the will to court that October. He said his uncle had died on or about the 30th of May.",
+   "His will is one of the best things in the whole tree. It's in the stories below. There was even ten pounds' worth of tobacco in it, to go toward his small bills."
   ],
   "sources": [
    {
     "label": "John Walsh's will",
     "link": "https://ngb.chebucto.org/Wills/walsh-john-2-480.shtml"
+   },
+   {
+    "label": "Petition of John Walsh of Keels, October 1862 (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRN-737N-M"
+   },
+   {
+    "label": "John Walsh's will, the last page (FamilySearch, free account)",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSRN-7371-C"
    },
    {
     "label": "French Shore christenings",
