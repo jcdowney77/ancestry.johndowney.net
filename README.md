@@ -4,6 +4,9 @@ The Downeys, Antles and Walshes of Coachman's Cove and Fleur de Lys, Newfoundlan
 
 **The site is at https://ancestry.johndowney.net.** This is the copy of record: everything on it, in files.
 
+- [The whole tree](https://ancestry.johndowney.net/tree/). 696 people you can drag around and search. Pick any two and it shows how they're related.
+- [The cousins](https://ancestry.johndowney.net/cousins/). Every aunt, uncle and first cousin on both sides, and whose children are whose.
+
 ## Start with the stories
 
 - [Dobbin the Diver](tree/Dobbin%20the%20Diver.md). A fisherman from St. Mary's who went down to more than fifty wrecks in a suit that leaked.
@@ -22,11 +25,11 @@ The Downeys, Antles and Walshes of Coachman's Cove and Fleur de Lys, Newfoundlan
 | [tree/In the papers.md](tree/In%20the%20papers.md) | What the old newspapers and government reports say, with a link to every page |
 | [tree/Sources.md](tree/Sources.md) | Every record, with a link |
 | [tree/How it was found.md](tree/How%20it%20was%20found.md) | What was searched, the dead ends and the mistakes |
-| [tree/downey-antle.ged](tree/downey-antle.ged) | The tree as a GEDCOM file, for any family tree program |
-| [tree/people.json](tree/people.json) | The same 69 people as plain data |
+| [tree/downey-antle.ged](tree/downey-antle.ged) | The whole tree as a GEDCOM file, for any family tree program |
+| [tree/people.json](tree/people.json) | The 69 people in the direct lines as plain data |
 | [site](site) | The website itself |
 
-The headstone pictures are on the site and not in here. They belong to the [Stonepics project](https://www.stonepics.com/cds/index.htm), which doesn't want them on commercial sites, and GitHub is one.
+The headstone pictures are on the site and not in here. They belong to the [Stonepics project](https://www.stonepics.com/cds/index.htm), which doesn't want them on commercial sites, and GitHub is one. The fonts are Old Standard TT and Libre Franklin, both under the [SIL Open Font License](https://openfontlicense.org).
 
 ## How sure is it?
 
